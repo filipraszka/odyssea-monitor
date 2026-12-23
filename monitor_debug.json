@@ -8,72 +8,6 @@
       "payload": {}
     },
     {
-      "url": "https://www.cinemacity.cz/system/routes",
-      "status": 200,
-      "content_type": "application/json;charset=utf-8",
-      "payload": {
-        "LOGIN_FORM": "/account#/login",
-        "LOGIN_PROCESS_LOCAL": "/presLogin",
-        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_PARTIALS": "/mycineworld/account/edit/{formName}",
-        "ACCOUNT_MANAGEMENT_CHANGE_PASSWORD": "/mycineworld/account/change-password",
-        "ACCOUNT_MANAGEMENT_UPDATE_PASSWORD": "/account#/update-password",
-        "ACCOUNT_MANAGEMENT_PROCESS_UPGRADE": "/account/upgrade",
-        "ACCOUNT_MANAGEMENT_RESET_PASSWORD": "/account#/password-reset",
-        "ACCOUNT_MANAGEMENT_MMA_PAGE": "/account",
-        "MOVIE_BY_ID": "/films/{film-name}/{film-id}",
-        "ACCOUNT_MANAGEMENT_UPGRADE_FORM": "/account/upgrade",
-        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_ACTION": "/mycineworld/account/change-details",
-        "LOGIN_PROCESS_FACEBOOK": "/presFacebookLogin",
-        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_FORM": "/mycineworld/account/edit",
-        "STATIC_PAGE": "/staticpages/**",
-        "LOGIN_PROCESS_LOGOUT": "/account#/logout",
-        "MOVIE_BY_NAME": "/films/{film-name}",
-        "REGISTRATION_FORM": "/account#/signup/my-cinema-city",
-        "REGISTRATION_PROCESS": "/presEnroll",
-        "CINEMA_BY_NAME": "/cinemas/{cinema-key}",
-        "ACCOUNT_MANAGEMENT_RESEND_VOUCHERS": "/mycineworld/resend-vouchers",
-        "CINEMA_BY_ID": "/cinemas/{cinema-key}/{cinema-id}",
-        "CINEMA_WHATSON": "/whatson",
-        "REGISTRATION_DISCOUNT_MODAL": "/presEnroll/discountModal",
-        "SYSTEM_ROUTER_ROUTES": "/system/routes",
-        "GENERAL_CONTACT": "/contact",
-        "LOGIN_QUERY_STATUS": "/isLoggedIn"
-      }
-    },
-    {
-      "url": "https://www.cinemacity.cz/system/routes",
-      "status": 200,
-      "content_type": "application/json;charset=utf-8",
-      "payload": {
-        "LOGIN_FORM": "/account#/login",
-        "LOGIN_PROCESS_LOCAL": "/presLogin",
-        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_PARTIALS": "/mycineworld/account/edit/{formName}",
-        "ACCOUNT_MANAGEMENT_CHANGE_PASSWORD": "/mycineworld/account/change-password",
-        "ACCOUNT_MANAGEMENT_UPDATE_PASSWORD": "/account#/update-password",
-        "ACCOUNT_MANAGEMENT_PROCESS_UPGRADE": "/account/upgrade",
-        "ACCOUNT_MANAGEMENT_RESET_PASSWORD": "/account#/password-reset",
-        "ACCOUNT_MANAGEMENT_MMA_PAGE": "/account",
-        "MOVIE_BY_ID": "/films/{film-name}/{film-id}",
-        "ACCOUNT_MANAGEMENT_UPGRADE_FORM": "/account/upgrade",
-        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_ACTION": "/mycineworld/account/change-details",
-        "LOGIN_PROCESS_FACEBOOK": "/presFacebookLogin",
-        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_FORM": "/mycineworld/account/edit",
-        "STATIC_PAGE": "/staticpages/**",
-        "LOGIN_PROCESS_LOGOUT": "/account#/logout",
-        "MOVIE_BY_NAME": "/films/{film-name}",
-        "REGISTRATION_FORM": "/account#/signup/my-cinema-city",
-        "REGISTRATION_PROCESS": "/presEnroll",
-        "CINEMA_BY_NAME": "/cinemas/{cinema-key}",
-        "ACCOUNT_MANAGEMENT_RESEND_VOUCHERS": "/mycineworld/resend-vouchers",
-        "CINEMA_BY_ID": "/cinemas/{cinema-key}/{cinema-id}",
-        "CINEMA_WHATSON": "/whatson",
-        "REGISTRATION_DISCOUNT_MODAL": "/presEnroll/discountModal",
-        "SYSTEM_ROUTER_ROUTES": "/system/routes",
-        "GENERAL_CONTACT": "/contact",
-        "LOGIN_QUERY_STATUS": "/isLoggedIn"
-      }
-    },
-    {
       "url": "https://v1.api.service.cmp.usercentrics.eu/latest/core/A1WRS51BB4TT7A",
       "status": 200,
       "content_type": "application/json; charset=utf-8",
@@ -109,16 +43,6 @@
             "scanConfigDomainRef": "cinemacity.cz"
           }
         ]
-      }
-    },
-    {
-      "url": "https://connect.facebook.net/app_config/json/2377565425667553/",
-      "status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "payload": {
-        "fedcm": {
-          "default": false
-        }
       }
     },
     {
@@ -1070,10 +994,1430 @@
       }
     },
     {
+      "url": "https://www.cinemacity.cz/system/routes",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "payload": {
+        "LOGIN_FORM": "/account#/login",
+        "LOGIN_PROCESS_LOCAL": "/presLogin",
+        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_PARTIALS": "/mycineworld/account/edit/{formName}",
+        "ACCOUNT_MANAGEMENT_CHANGE_PASSWORD": "/mycineworld/account/change-password",
+        "ACCOUNT_MANAGEMENT_UPDATE_PASSWORD": "/account#/update-password",
+        "ACCOUNT_MANAGEMENT_PROCESS_UPGRADE": "/account/upgrade",
+        "ACCOUNT_MANAGEMENT_RESET_PASSWORD": "/account#/password-reset",
+        "ACCOUNT_MANAGEMENT_MMA_PAGE": "/account",
+        "MOVIE_BY_ID": "/films/{film-name}/{film-id}",
+        "ACCOUNT_MANAGEMENT_UPGRADE_FORM": "/account/upgrade",
+        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_ACTION": "/mycineworld/account/change-details",
+        "LOGIN_PROCESS_FACEBOOK": "/presFacebookLogin",
+        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_FORM": "/mycineworld/account/edit",
+        "STATIC_PAGE": "/staticpages/**",
+        "LOGIN_PROCESS_LOGOUT": "/account#/logout",
+        "MOVIE_BY_NAME": "/films/{film-name}",
+        "REGISTRATION_FORM": "/account#/signup/my-cinema-city",
+        "REGISTRATION_PROCESS": "/presEnroll",
+        "CINEMA_BY_NAME": "/cinemas/{cinema-key}",
+        "ACCOUNT_MANAGEMENT_RESEND_VOUCHERS": "/mycineworld/resend-vouchers",
+        "CINEMA_BY_ID": "/cinemas/{cinema-key}/{cinema-id}",
+        "CINEMA_WHATSON": "/whatson",
+        "REGISTRATION_DISCOUNT_MODAL": "/presEnroll/discountModal",
+        "SYSTEM_ROUTER_ROUTES": "/system/routes",
+        "GENERAL_CONTACT": "/contact",
+        "LOGIN_QUERY_STATUS": "/isLoggedIn"
+      }
+    },
+    {
+      "url": "https://www.cinemacity.cz/system/routes",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "payload": {
+        "LOGIN_FORM": "/account#/login",
+        "LOGIN_PROCESS_LOCAL": "/presLogin",
+        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_PARTIALS": "/mycineworld/account/edit/{formName}",
+        "ACCOUNT_MANAGEMENT_CHANGE_PASSWORD": "/mycineworld/account/change-password",
+        "ACCOUNT_MANAGEMENT_UPDATE_PASSWORD": "/account#/update-password",
+        "ACCOUNT_MANAGEMENT_PROCESS_UPGRADE": "/account/upgrade",
+        "ACCOUNT_MANAGEMENT_RESET_PASSWORD": "/account#/password-reset",
+        "ACCOUNT_MANAGEMENT_MMA_PAGE": "/account",
+        "MOVIE_BY_ID": "/films/{film-name}/{film-id}",
+        "ACCOUNT_MANAGEMENT_UPGRADE_FORM": "/account/upgrade",
+        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_ACTION": "/mycineworld/account/change-details",
+        "LOGIN_PROCESS_FACEBOOK": "/presFacebookLogin",
+        "ACCOUNT_MANAGEMENT_CHANGE_DETAILS_FORM": "/mycineworld/account/edit",
+        "STATIC_PAGE": "/staticpages/**",
+        "LOGIN_PROCESS_LOGOUT": "/account#/logout",
+        "MOVIE_BY_NAME": "/films/{film-name}",
+        "REGISTRATION_FORM": "/account#/signup/my-cinema-city",
+        "REGISTRATION_PROCESS": "/presEnroll",
+        "CINEMA_BY_NAME": "/cinemas/{cinema-key}",
+        "ACCOUNT_MANAGEMENT_RESEND_VOUCHERS": "/mycineworld/resend-vouchers",
+        "CINEMA_BY_ID": "/cinemas/{cinema-key}/{cinema-id}",
+        "CINEMA_WHATSON": "/whatson",
+        "REGISTRATION_DISCOUNT_MODAL": "/presEnroll/discountModal",
+        "SYSTEM_ROUTER_ROUTES": "/system/routes",
+        "GENERAL_CONTACT": "/contact",
+        "LOGIN_QUERY_STATUS": "/isLoggedIn"
+      }
+    },
+    {
+      "url": "https://connect.facebook.net/app_config/json/2377565425667553/",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "payload": {
+        "fedcm": {
+          "default": false
+        }
+      }
+    },
+    {
       "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
       "status": 200,
       "content_type": "application/json; charset=utf-8",
       "payload": {}
+    },
+    {
+      "url": "https://v1.api.service.cmp.usercentrics.eu/latest/core/A1WRS51BB4TT7A",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "payload": {
+        "id": "A1WRS51BB4TT7A",
+        "version": "6.1.31",
+        "languages": [
+          "cs",
+          "en"
+        ],
+        "crossDomainConsentSharingEnabled": true,
+        "enableBotDetection": true,
+        "allowedDomains": {
+          "list": [
+            "cinemacity.cz",
+            "tickets.cinemacity.cz",
+            "*.usercentrics-sandbox.eu",
+            "*.usercentrics-staging.eu",
+            "*.usercentrics.eu",
+            "*.usercentrics-develop.eu",
+            "storage.googleapis.com/usercentrics-integration-test-browser-ui/*",
+            "usercentrics-integration-test-browser-ui.storage.googleapis.com/*",
+            "*.appetize.io/embed/*"
+          ]
+        },
+        "cmp": {
+          "version": "4.38.0",
+          "type": "gdpr"
+        },
+        "testDomains": [
+          {
+            "testDomain": "stg.cinemacity.cz",
+            "scanConfigDomainRef": "cinemacity.cz"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/cs/GDPR/A1WRS51BB4TT7A/6.1.31/6.1.31?isOutsideRegion=true",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "payload": {
+        "ui": {
+          "closedView": "none",
+          "theme": "cb",
+          "language": "cs",
+          "reshowAfterDays": 366,
+          "dpsDisplayFormat": "ALL",
+          "poweredByLogo": "UC",
+          "lifecycleStatus": "active",
+          "gpcSignalHonoured": false
+        },
+        "languages": {
+          "languages": {
+            "cs": {
+              "name": "Čeština"
+            },
+            "en": {
+              "name": "English"
+            }
+          }
+        },
+        "core": {
+          "dataLayers": [
+            "dataLayer"
+          ],
+          "analyticsEnabled": true,
+          "googleConsentModeEnabled": true,
+          "advertiserConsentModeEnabled": true
+        },
+        "setting": {
+          "id": "A1WRS51BB4TT7A",
+          "version": "6.1.31",
+          "type": "GDPR"
+        },
+        "ageVerification": {
+          "enabled": false,
+          "ageThreshold": 18,
+          "verificationMethod": "yesno",
+          "backgroundColor": "",
+          "backgroundOpacity": 70,
+          "aboveAgeBackgroundColor": "",
+          "aboveAgeTextColor": "",
+          "underAgeBackgroundColor": "",
+          "underAgeTextColor": "",
+          "redirectUrl": "",
+          "logoUrl": "",
+          "logoSize": 32,
+          "logoAltTag": "",
+          "contentTitle": "Musíme ověřit váš věk",
+          "contentText": "Pro přístup k obsahu tohoto webu musíte splňovat požadavek na minimální věk.",
+          "buttonOverAgeText": "Je mi 18 nebo více let",
+          "buttonUnderAgeText": "Je mi méně než 18 let"
+        },
+        "dps": {
+          "categories": {
+            "marketing": {
+              "name": "Marketing",
+              "dps": {
+                "XYQZBUojc": false,
+                "9V8bg4D63": false,
+                "S1_9Vsuj-Q": false,
+                "LykAT-gy": false,
+                "ko1w5PpFl": false
+              },
+              "state": "ALL_DENIED"
+            },
+            "functional": {
+              "name": "Funkční",
+              "dps": {
+                "HkIVcNiuoZX": false,
+                "S1pcEj_jZX": false,
+                "BJ59EidsWQ": false,
+                "SkPc5EjOsWm": false,
+                "BJz7qNsdj-7": false,
+                "HkPBYFofN": false,
+                "Hko_qNsui-Q": false,
+                "H1PKqNodoWQ": false,
+                "J39GyuWQq": false
+              },
+              "state": "ALL_DENIED"
+            },
+            "essential": {
+              "name": "Nezbytné",
+              "dps": {
+                "H1Vl5NidjWX": true,
+                "rJJjcVouoZ7": true
+              },
+              "essential": true,
+              "state": "ALL_ACCEPTED"
+            },
+            "customcategory-8ee90b89-c618-44a4-b4b5-f0d7a8e26cf0": {
+              "name": "Analytics",
+              "dps": {
+                "HkocEodjb7": false,
+                "H1RKcVjuo-X": false
+              },
+              "state": "ALL_DENIED"
+            }
+          },
+          "services": {
+            "rJJjcVouoZ7": {
+              "name": "gstatic.com",
+              "version": "8.3.7",
+              "category": "essential",
+              "essential": true,
+              "consent": {
+                "given": true,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "a8d0aadbb9c340197362e670095e694c50d28beee1605603442fbce10fb7b7d7"
+            },
+            "H1Vl5NidjWX": {
+              "name": "Usercentrics Consent Management Platform",
+              "version": "40.18.48",
+              "category": "essential",
+              "essential": true,
+              "consent": {
+                "given": true,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "b371eb2fc592043cb547bb8467db686ad5ec44b873a9c71196e042a7889b482f"
+            },
+            "J39GyuWQq": {
+              "name": "Amazon Web Services",
+              "version": "12.4.7",
+              "category": "functional",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "9cdcf10ad68db8f1b814b4cad505eb59ed88cbabdf1b075841429996bcb9c69b"
+            },
+            "HkIVcNiuoZX": {
+              "name": "Cloudflare",
+              "version": "6.3.16",
+              "category": "functional",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "b7e68996590ca0a6e88ee95ab29b0ef870f57eba750d06cf17799510896f8f84"
+            },
+            "LykAT-gy": {
+              "name": "Conversion Linker",
+              "version": "3.4.6",
+              "category": "marketing",
+              "essential": false,
+              "gcm": {
+                "adStorage": true
+              },
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "eef54601e70605c81b922aeaae53cd47f3e8672d6d9a815c0a6f37fb80120152"
+            },
+            "H1RKcVjuo-X": {
+              "name": "Crazy Egg",
+              "version": "5.1.3",
+              "category": "customcategory-8ee90b89-c618-44a4-b4b5-f0d7a8e26cf0",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "f3ccead7cef6d51de3c837c17b8dbb510e65cecdef4beabb95f3dd921cba9695"
+            },
+            "9V8bg4D63": {
+              "name": "DoubleClick Ad",
+              "version": "9.6.18",
+              "category": "marketing",
+              "essential": false,
+              "gcm": {
+                "adStorage": true
+              },
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "ae1a21e7a2ebdd1123a15edf1642421dfcb6eb6f28dd4b2a496d173765c3da0d"
+            },
+            "ko1w5PpFl": {
+              "name": "Facebook Pixel",
+              "version": "23.12.23",
+              "category": "marketing",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "b647d8a9a87cf75f5653dabba2440f992e49592ba45d9def576c2be19398955d"
+            },
+            "XYQZBUojc": {
+              "name": "Facebook Social Plugins",
+              "version": "9.6.4",
+              "category": "marketing",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "87d6f603c5b3069ed90edbdb07f22617d4f6611568cf3acfce61cc071b39e480"
+            },
+            "S1_9Vsuj-Q": {
+              "name": "Google Ads",
+              "version": "15.8.34",
+              "category": "marketing",
+              "essential": false,
+              "gcm": {
+                "adStorage": true
+              },
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "eddb301294bbbbb9ab7ece96b8e925222a3e5f118072c12006581b7d176f11fa"
+            },
+            "H1PKqNodoWQ": {
+              "name": "Google AJAX",
+              "version": "6.4.3",
+              "category": "functional",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "a10a3c27625ceb0229eea80bb63fea298f95b89e5204ca362a484dd6df6d8d93"
+            },
+            "HkocEodjb7": {
+              "name": "Google Analytics",
+              "version": "52.11.48",
+              "category": "customcategory-8ee90b89-c618-44a4-b4b5-f0d7a8e26cf0",
+              "essential": false,
+              "gcm": {
+                "analyticsStorage": true
+              },
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "19204a3fc4ee51d4470c25deea050311a4ee22393bf16f1ea341e4216f1176dd"
+            },
+            "HkPBYFofN": {
+              "name": "Google Fonts",
+              "version": "10.3.2",
+              "category": "functional",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "dd659e6d8e059f50fabdd723aa71f2cf6e562f8dd2e53d3b4ceea5710ea207b3"
+            },
+            "S1pcEj_jZX": {
+              "name": "Google Maps",
+              "version": "21.10.12",
+              "category": "functional",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "7074e9fddd7317e3df950ca1d05a022033706727bd11fd228b4b6981a65e39ca"
+            },
+            "SkPc5EjOsWm": {
+              "name": "Google Syndication",
+              "version": "6.2.3",
+              "category": "functional",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "94ae5251785cadded9fb28ca825d7d2c168cf492f312489c9e94abd6330a1375"
+            },
+            "BJ59EidsWQ": {
+              "name": "Google Tag Manager",
+              "version": "25.7.31",
+              "category": "functional",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "e94ccc0e93693c8e8954ee9c3b5257d0ee1a1c4e878cfebb206657ad26314479"
+            },
+            "Hko_qNsui-Q": {
+              "name": "reCAPTCHA",
+              "version": "14.5.16",
+              "category": "functional",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "c554d5495abf2487fa7459df56d0c4ee7faa8a8054061b38c557c12699920943"
+            },
+            "BJz7qNsdj-7": {
+              "name": "YouTube Video",
+              "version": "15.8.22",
+              "category": "functional",
+              "essential": false,
+              "consent": {
+                "given": false,
+                "type": "IMPLICIT"
+              },
+              "subservices": {},
+              "processorId": "68631717e005c28cefa69d51a8ce877f325be1640dd285200b0f11fdf29af6cd"
+            }
+          },
+          "granularConsentDisabled": false
+        },
+        "gcm": {
+          "developerId": "developer_id.dOThhZD"
+        },
+        "theme": {
+          "privacyButton": {
+            "default": {
+              "position": "left",
+              "size": 64,
+              "pages": [],
+              "icon": {
+                "url": "https://img.usercentrics.eu/misc/icon-fingerprint.svg",
+                "type": "fingerprint"
+              }
+            },
+            "screens": {
+              "mobile": {
+                "size": 44
+              }
+            }
+          },
+          "cmp": {
+            "default": {
+              "layout": {
+                "template": "BAR",
+                "position": "bottom"
+              },
+              "elements": {
+                "logo": {
+                  "url": "https://www.cinemacity.cz/xmedia/img/10101/logo.png",
+                  "alt": "Cinema City Czechia"
+                },
+                "buttons": {
+                  "borderRadius": "50px",
+                  "order": [
+                    [
+                      "deny",
+                      "save",
+                      "accept"
+                    ]
+                  ]
+                }
+              },
+              "visibility": {
+                "showCategoriesToggles": true,
+                "showMoreInformationLink": true
+              },
+              "typography": {
+                "font": "Roboto"
+              },
+              "colors": {
+                "light": {
+                  "main": {
+                    "primary": "#0045A5",
+                    "neutral": "#ffffff",
+                    "text": "#696969",
+                    "border": "#DDDDDD"
+                  },
+                  "links": {
+                    "anchor": "#f5821e",
+                    "icon": "#f5821e"
+                  },
+                  "buttons": {
+                    "accept": {
+                      "background": "#f5821e",
+                      "text": "#FFFFFF"
+                    },
+                    "deny": {
+                      "background": "#FFFFFF",
+                      "text": "#696969"
+                    },
+                    "save": {
+                      "background": "#FFFFFF",
+                      "text": "#696969"
+                    },
+                    "ok": {
+                      "background": "#F5F5F5",
+                      "text": "#303030"
+                    }
+                  },
+                  "cmp": {
+                    "background": "#FFFFFF",
+                    "overlay": "#333333",
+                    "scrollbarThumb": "#c3c3c3"
+                  },
+                  "tabs": {
+                    "containerBackground": "#fff",
+                    "tabInactive": "#696969",
+                    "tabActive": "#696969"
+                  },
+                  "toggle": {
+                    "background": {
+                      "active": "#f5821e",
+                      "inactive": "#d5d5d5"
+                    }
+                  }
+                }
+              }
+            },
+            "screens": {
+              "desktop": {
+                "first": {
+                  "features": {
+                    "denyConsentsOnClose": false
+                  }
+                },
+                "second": {
+                  "layout": {
+                    "position": "center"
+                  },
+                  "elements": {
+                    "buttons": {
+                      "order": [
+                        [
+                          "deny",
+                          "save",
+                          "accept"
+                        ]
+                      ]
+                    }
+                  },
+                  "visibility": {
+                    "hideDataProcessingServices": false,
+                    "hideServicesToggles": false,
+                    "hideLanguageSwitch": false
+                  }
+                }
+              },
+              "mobile": {
+                "base": {
+                  "elements": {
+                    "buttons": {
+                      "order": [
+                        [
+                          "deny"
+                        ],
+                        [
+                          "save"
+                        ],
+                        [
+                          "accept"
+                        ]
+                      ]
+                    }
+                  }
+                },
+                "second": {
+                  "elements": {
+                    "buttons": {
+                      "order": [
+                        [
+                          "deny"
+                        ],
+                        [
+                          "save"
+                        ],
+                        [
+                          "accept"
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "custom": {
+            "css": ".cmp.cb.bottom.desktop .main-wrapper #center-container .cb-toggles {\r\n  margin-top: 2em;\r\n}\r\n\r\n.buttons .save.uc-save-button,\r\n.buttons .deny.uc-deny-button {\r\n  border: solid 2px #f5821e;\r\n}"
+          }
+        },
+        "consent": {
+          "controllerId": "",
+          "createdAt": 0,
+          "language": "cs",
+          "required": true,
+          "setting": {
+            "id": "A1WRS51BB4TT7A",
+            "version": "6.1.31",
+            "type": "GDPR"
+          },
+          "updatedAt": 0,
+          "updatedBy": "onInitialPageLoad",
+          "type": "IMPLICIT",
+          "version": 1,
+          "status": "ALL_DENIED",
+          "hash": "",
+          "serviceIds": []
+        },
+        "i18n": {
+          "categories": {
+            "marketing": {
+              "description": "Tyto technologie používají inzerenti k zobrazování cílených reklam.",
+              "name": "Marketing",
+              "id": "marketing"
+            },
+            "functional": {
+              "description": "Tyto technologie nám umožňují analyzovat chování uživatelů za účelem měření a zlepšování výkonu.",
+              "name": "Funkční",
+              "id": "functional"
+            },
+            "essential": {
+              "description": "Tyto technologie jsou nezbytné pro aktivaci základních funkcí našich služeb.",
+              "name": "Nezbytné",
+              "id": "essential"
+            },
+            "customcategory-8ee90b89-c618-44a4-b4b5-f0d7a8e26cf0": {
+              "description": "",
+              "name": "Analytics",
+              "id": "customcategory-8ee90b89-c618-44a4-b4b5-f0d7a8e26cf0"
+            }
+          },
+          "services": {
+            "H1Vl5NidjWX": {
+              "description": "",
+              "id": "H1Vl5NidjWX",
+              "legalBasis": [],
+              "name": "Usercentrics Consent Management Platform"
+            },
+            "HkIVcNiuoZX": {
+              "description": "",
+              "id": "HkIVcNiuoZX",
+              "legalBasis": [],
+              "name": "Cloudflare"
+            },
+            "S1pcEj_jZX": {
+              "description": "",
+              "id": "S1pcEj_jZX",
+              "legalBasis": [],
+              "name": "Google Maps"
+            },
+            "BJ59EidsWQ": {
+              "description": "",
+              "id": "BJ59EidsWQ",
+              "legalBasis": [],
+              "name": "Google Tag Manager"
+            },
+            "XYQZBUojc": {
+              "description": "",
+              "id": "XYQZBUojc",
+              "legalBasis": [],
+              "name": "Facebook Social Plugins"
+            },
+            "SkPc5EjOsWm": {
+              "description": "",
+              "id": "SkPc5EjOsWm",
+              "legalBasis": [],
+              "name": "Google Syndication"
+            },
+            "BJz7qNsdj-7": {
+              "description": "",
+              "id": "BJz7qNsdj-7",
+              "legalBasis": [],
+              "name": "YouTube Video"
+            },
+            "HkocEodjb7": {
+              "description": "",
+              "id": "HkocEodjb7",
+              "legalBasis": [],
+              "name": "Google Analytics"
+            },
+            "HkPBYFofN": {
+              "description": "",
+              "id": "HkPBYFofN",
+              "legalBasis": [],
+              "name": "Google Fonts"
+            },
+            "Hko_qNsui-Q": {
+              "description": "",
+              "id": "Hko_qNsui-Q",
+              "legalBasis": [],
+              "name": "reCAPTCHA"
+            },
+            "H1PKqNodoWQ": {
+              "description": "",
+              "id": "H1PKqNodoWQ",
+              "legalBasis": [],
+              "name": "Google AJAX"
+            },
+            "rJJjcVouoZ7": {
+              "description": "",
+              "id": "rJJjcVouoZ7",
+              "legalBasis": [],
+              "name": "gstatic.com"
+            },
+            "9V8bg4D63": {
+              "description": "",
+              "id": "9V8bg4D63",
+              "legalBasis": [],
+              "name": "DoubleClick Ad"
+            },
+            "S1_9Vsuj-Q": {
+              "description": "",
+              "id": "S1_9Vsuj-Q",
+              "legalBasis": [],
+              "name": "Google Ads"
+            },
+            "LykAT-gy": {
+              "description": "",
+              "id": "LykAT-gy",
+              "legalBasis": [],
+              "name": "Conversion Linker"
+            },
+            "ko1w5PpFl": {
+              "description": "",
+              "id": "ko1w5PpFl",
+              "legalBasis": [],
+              "name": "Facebook Pixel"
+            },
+            "H1RKcVjuo-X": {
+              "description": "",
+              "id": "H1RKcVjuo-X",
+              "legalBasis": [],
+              "name": "Crazy Egg"
+            },
+            "J39GyuWQq": {
+              "description": "",
+              "id": "J39GyuWQq",
+              "legalBasis": [],
+              "name": "Amazon Web Services"
+            }
+          },
+          "base": {
+            "ariaLabels": {
+              "acceptAllButton": "Accepta-ho tot",
+              "app_collapse": "Sbalit",
+              "app_copyControllerId": "Kopírovat ID správce",
+              "app_expand": "Roztáhnout",
+              "app_languageSelector": "Vybrat jazyk",
+              "app_serviceInCategoryDetails": "Zobrazit detail služby",
+              "ccpaButton": "Souhlas s CCPA",
+              "ccpaMoreInformation": "Més Informació",
+              "closeButton": "Zavřít vrstvu",
+              "collapse": "Sbalit",
+              "cookiePolicyButton": "Otevřít adresa URL zásad používání souborů cookie",
+              "copyControllerId": "Kopírovat ID správce",
+              "denyAllButton": "Rebutja-ho tot",
+              "dsrButton": "Otevřít formulář žádosti subjektu údajů",
+              "expand": "Roztáhnout",
+              "fullscreenButton": "Spustit režim celé obrazovky",
+              "imprintButton": "Otevřít otisk",
+              "languageSelector": "Vybrat jazyk",
+              "privacyButton": "Otevřít",
+              "privacyPolicyButton": "Otevřít zásady ochrany osobních údajů",
+              "saveButton": "Uložit",
+              "serviceInCategoryDetails": "Zobrazit detail služby",
+              "servicesInCategory": "Seznam služby v této kategorii",
+              "tabButton": "Záložka",
+              "tv_collapse": "Sbalit",
+              "tv_copyControllerId": "Kopírovat ID správce",
+              "tv_expand": "Roztáhnout",
+              "tv_languageSelector": "Vybrat jazyk",
+              "tv_serviceInCategoryDetails": "Zobrazit detail služby",
+              "usercentricsCMPButtons": "Zápatí včetně tlačítek",
+              "usercentricsCMPContent": "Obsah",
+              "usercentricsCMPHeader": "Záhlaví včetně výběru jazyka a externích odkazů",
+              "usercentricsCMPUI": "Rozhraní platformy pro správu souhlasu",
+              "usercentricsCard": "Karta",
+              "usercentricsList": "Seznam",
+              "vendorConsentToggle": "Consentiment",
+              "vendorDetailedStorageInformation": "Informació detallada d'emmagatzematge",
+              "vendorLegIntToggle": "Interès legítim"
+            },
+            "cookieInformation": {
+              "anyDomain": "libovolná doména (např. cookie první strany)",
+              "cookieRefresh": "Obnovení souborů cookie",
+              "cookieStorage": "Ukládání souborů cookie",
+              "day": "den",
+              "days": "dnů",
+              "description": "Níže vidíte nejdelší možnou dobu uložení informací na zařízení, jak je nastavena při použití jakékoliv metody ukládání.",
+              "domain": "Doména",
+              "duration": "Trvání",
+              "error": "Litujeme, nemohli jsme načíst požadované informace.",
+              "hour": "hod",
+              "hours": "hod",
+              "identifier": "Identifikátor",
+              "loading": "Načítám informace o uchovávání",
+              "maximumAge": "Maximální doba uchovávání souborů cookie",
+              "minute": "min",
+              "minutes": "min",
+              "month": "měsíc",
+              "months": "měsíce",
+              "multipleDomains": "může existovat více subdomén",
+              "name": "Název",
+              "disclosureDescription": "Description",
+              "no": "ne",
+              "nonCookieStorage": "Uchovávání souborů jiných než cookie",
+              "disclosureOptOut": "Opt-out",
+              "purposes": "Purposes",
+              "specialPurposes": "Special Purposes",
+              "second": "sekunda",
+              "seconds": "s",
+              "session": "Relace",
+              "storedInformation": "Uložené informace",
+              "storedInformationDescription": "Tato služba používá různé způsoby ukládání informací na zařízení uživatele, jak je uvedeno níže.",
+              "title": "Informace o uchovávání",
+              "titleDetailed": "Podrobné informace o uchovávání",
+              "tryAgain": "Chcete akci opakovat?",
+              "type": "Typ",
+              "year": "rok",
+              "years": "roky",
+              "yes": "ano"
+            },
+            "links": {},
+            "poweredBy": {
+              "isEnabled": true,
+              "labels": {
+                "prefix": "Powered by",
+                "uc": "Usercentrics Consent Management",
+                "cb": "Usercentrics Cookiebot",
+                "partner": ""
+              },
+              "links": {
+                "uc": "https://usercentrics.com/consent-management-platform-powered-by-usercentrics/",
+                "partner": ""
+              }
+            },
+            "serviceDetail": {
+              "dataCollected": {
+                "description": "Tento seznam představuje všechny (osobní) údaje, které jsou shromažďovány touto službou nebo jejím prostřednictvím.",
+                "title": "Shromážděné údaje"
+              },
+              "dataDistribution": {
+                "processingLocationDescription": "Toto je primární místo, kde jsou shromážděné údaje zpracovávány. Pokud jsou údaje zpracovávány také v jiných zemích, budete o této skutečnosti informováni samostatně.",
+                "processingLocationTitle": "Místo zpracování",
+                "thirdPartyCountriesDescription": "Tato služba může předávat shromážděné osobní údaje do jiné země. Upozorňujeme, že tato služba může přenášet osobní údaje do země bez požadovaných standardů ochrany osobních údajů. Níže naleznete seznam zemí, do kterých jsou údaje přenášeny. Další informace o zárukách naleznete v zásadách ochrany osobních údajů poskytovatele nebo se můžete obrátit přímo na poskytovatele.",
+                "thirdPartyCountriesTitle": "Předávání do třetích zemí"
+              },
+              "dataProtectionOfficer": {
+                "description": "Níže naleznete e-mailovou adresu pověřence pro ochranu osobních údajů zpracovatelské společnosti.",
+                "title": "Pověřenec pro ochranu osobních údajů zpracovatelské společnosti"
+              },
+              "dataPurposes": {
+                "description": "Tento seznam představuje účely shromažďování a zpracování údajů.",
+                "title": "Účely údajů"
+              },
+              "dataRecipients": {
+                "description": "Následující obsahuje příjemce shromážděných údajů.",
+                "title": "Příjemci údajů"
+              },
+              "descriptionTitle": "Popis služby",
+              "history": {
+                "description": null,
+                "title": "Historie"
+              },
+              "legalBasis": {
+                "description": "Níže je popsán požadovaný právní základ pro zpracování údajů.",
+                "title": "Právní základ"
+              },
+              "retentionPeriod": {
+                "description": "Doba uchovávání je čas, po který jsou shromáždě údaje uloženy pro účely zpracování. Jakmile již údaje nebudou pro uvedené účely zpracování zapotřebí, musí být vymazány.",
+                "title": "Doba uchovávání"
+              },
+              "technologiesUsed": {
+                "description": "Tento seznam představuje všechny technologie, které tato služba používá ke shromažďování údajů.",
+                "title": "Použité technologie"
+              },
+              "urls": {
+                "cookiePolicyTitle": "Klikněte sem a přečtěte si zásady souborů cookie zpracovatele údajů",
+                "optOutTitle": "Klikněte sem pro odhlášení od tohoto zpracovatele na všech doménách",
+                "privacyPolicyTitle": "Klikněte sem a přečtěte si zásady ochrany osobních údajů zpracovatele údajů"
+              }
+            },
+            "back": "Zpět",
+            "consentGiven": "ano",
+            "consentNotGiven": "ne",
+            "consentType": "Typ souhlasu",
+            "controllerId": "ID pro vyžádání údajů o souhlasu",
+            "copied": "zkopírováno",
+            "copy": "kopírovat",
+            "date": "Datum",
+            "decision": "Rozhodnutí",
+            "details": "Podrobnosti",
+            "explicit": "Explicitní",
+            "gpcSignalHonored": "Nastavení GPC je respektováno",
+            "implicit": "Implicitní",
+            "implicitNo": "Ne (výchozí)",
+            "implicitYes": "Ano (výchozí)",
+            "privacyButton": "Nastavení ochrany osobních údajů",
+            "showLess": "Méně informací",
+            "showMore": "Více informací",
+            "subservice": "Dílčí služba",
+            "subservices": "Dílčí služby",
+            "subservicesDescription": "Níže naleznete všechny služby podřízené této službě. Aktuální stav souhlasu této služby se vztahuje na na všechny dílčí služby.",
+            "accepted": "ano",
+            "anyDomain": "libovolná doména (např. cookie první strany)",
+            "btnBannerReadMore": "Více informací",
+            "cookiePolicyInfo": "Klikněte sem a přečtěte si zásady souborů cookie zpracovatele údajů",
+            "cookiePolicyLinkText": "Zásady používání souborů cookie",
+            "cookiePolicyUrl": "",
+            "dataCollectedInfo": "Tento seznam představuje všechny (osobní) údaje, které jsou shromažďovány touto službou nebo jejím prostřednictvím.",
+            "dataCollectedList": "Shromážděné údaje",
+            "dataProtectionOfficer": "Pověřenec pro ochranu osobních údajů zpracovatelské společnosti",
+            "dataProtectionOfficerInfo": "Níže naleznete e-mailovou adresu pověřence pro ochranu osobních údajů zpracovatelské společnosti.",
+            "dataPurposes": "Účely údajů",
+            "dataPurposesInfo": "Tento seznam představuje účely shromažďování a zpracování údajů.",
+            "dataRecipientsList": "Příjemci údajů",
+            "dataRecipientsListInfo": "Následující obsahuje příjemce shromážděných údajů.",
+            "day": "den",
+            "days": "dnů",
+            "denied": "ne",
+            "descriptionOfService": "Popis služby",
+            "detailedStorageInformation": "Podrobné informace o uchovávání",
+            "domain": "Doména",
+            "duration": "Trvání",
+            "history": "Historie",
+            "hour": "hod",
+            "hours": "hod",
+            "identifier": "Identifikátor",
+            "imprintLinkText": "Právní upozornění",
+            "imprintUrl": "",
+            "informationLoadingNotPossible": "Litujeme, nemohli jsme načíst požadované informace.",
+            "legalBasisInfo": "Níže je popsán požadovaný právní základ pro zpracování údajů.",
+            "legalBasisList": "Právní základ",
+            "loadingStorageInformation": "Načítám informace o uchovávání",
+            "locationOfProcessing": "Místo zpracování",
+            "locationofProcessingInfo": "Toto je primární místo, kde jsou shromážděné údaje zpracovávány. Pokud jsou údaje zpracovávány také v jiných zemích, budete o této skutečnosti informováni samostatně.",
+            "maximumAgeCookieStorage": "Maximální doba uchovávání souborů cookie",
+            "minute": "min",
+            "minutes": "min",
+            "month": "měsíc",
+            "months": "měsíce",
+            "multipleDomains": "může existovat více subdomén",
+            "name": "Název",
+            "no": "ne",
+            "noImplicit": "Ne (výchozí)",
+            "nonCookieStorage": "Uchovávání souborů jiných než cookie",
+            "optOut": "Klikněte sem pro odhlášení od tohoto zpracovatele na všech doménách",
+            "policyOf": "Klikněte sem a přečtěte si zásady ochrany osobních údajů zpracovatele údajů",
+            "processingCompany": "Zpracovatelská společnost",
+            "privacyPolicyLinkText": "Zásady ochrany osobních údajů",
+            "privacyPolicyUrl": "",
+            "readLess": "Méně informací",
+            "retentionPeriod": "Doba uchovávání",
+            "retentionPeriodInfo": "Doba uchovávání je čas, po který jsou shromáždě údaje uloženy pro účely zpracování. Jakmile již údaje nebudou pro uvedené účely zpracování zapotřebí, musí být vymazány.",
+            "second": "sekunda",
+            "seconds": "s",
+            "session": "Relace",
+            "storageInformation": "Informace o uchovávání",
+            "storageInformationDescription": "Níže vidíte nejdelší možnou dobu uložení informací na zařízení, jak je nastavena při použití jakékoliv metody ukládání.",
+            "storedInformation": "Uložené informace",
+            "storedInformationDescription": "Tato služba používá různé způsoby ukládání informací na zařízení uživatele, jak je uvedeno níže.",
+            "tabs": {
+              "categories": "Kategorie",
+              "services": "Služby",
+              "about": "O",
+              "details": "Podrobnosti",
+              "consent": "Souhlas"
+            },
+            "technologiesUsed": "Použité technologie",
+            "technologiesUsedInfo": "Tento seznam představuje všechny technologie, které tato služba používá ke shromažďování údajů.",
+            "transferToThirdCountries": "Předávání do třetích zemí",
+            "transferToThirdCountriesInfo": "Tato služba může předávat shromážděné osobní údaje do jiné země. Upozorňujeme, že tato služba může přenášet osobní údaje do země bez požadovaných standardů ochrany osobních údajů. Níže naleznete seznam zemí, do kterých jsou údaje přenášeny. Další informace o zárukách naleznete v zásadách ochrany osobních údajů poskytovatele nebo se můžete obrátit přímo na poskytovatele.",
+            "tryAgain": "Chcete akci opakovat?",
+            "type": "Typ",
+            "year": "rok",
+            "years": "roky",
+            "yes": "ano",
+            "yesImplicit": "Ano (výchozí)",
+            "ageVerificationTitle": "Musíme ověřit váš věk",
+            "ageVerificationDescription": "Pro přístup k obsahu tohoto webu musíte splňovat požadavek na minimální věk.",
+            "ageVerificationYes": "Je mi 18 nebo více let",
+            "ageVerificationNo": "Je mi méně než 18 let",
+            "dataTransferFilter": {
+              "all": "Vše",
+              "thirdCountry": "Předávání do třetích zemí"
+            },
+            "crossDomainConsent": {
+              "title": "Souhlas napříč doménami",
+              "appliesTo": "Váš souhlas se vztahuje na následující domény:",
+              "listOfDomains": "Seznam domén, na které se váš souhlas vztahuje:"
+            },
+            "dsr": "Neprodávejte ani nesdílejte mé osobní údaje",
+            "unsupportedBrowserMessage": "Aby tento banner fungoval správně, je nutné aktualizovat váš prohlížeč na aktuální verzi.",
+            "dsrFormLinkPrefix": "Můžete",
+            "dsrFormLink": "spravovat své údaje v tomto formuláři."
+          },
+          "gdpr": {
+            "continueWithoutAccept": "Pokračujte bez přijetí",
+            "addVendorCount": false,
+            "dutchThirdPartyText": "Spolupracujeme s třetími stranami (celkem %THIRD_PARTY_COUNT%), které mohou přijímat a°zpracovávat vaše údaje.",
+            "copMandatoryBadgeLabel": "Mandatory",
+            "exemptedBadgeLabel": "Vyňato",
+            "exemptedServicesHeading": "Povolit vyňaté služby",
+            "exemptedServicesLabel": "%EXEMPTED_SERVICE_COUNT% služby momentálně označené jako vyňaté",
+            "exemptedServicesOptOutAllLabel": "Odmítnout všechny vyňaté",
+            "exemptedServicesOptInAllLabel": "Povolit všechny vyňaté"
+          },
+          "firstLayer": {
+            "privacy": {
+              "title": "Nastavení ochrany osobních údajů",
+              "description": "Tento web využívá sledovací technologie webových stránek třetích stran k poskytování a neustálému zlepšování našich služeb, stejně jako k zobrazování reklam na základě zájmů uživatelů. Souhlasím a svůj souhlas mohu kdykoliv odvolat nebo změnit s účinkem do budoucna.",
+              "about": "Cookies jsou malé textové soubory, které mohou být používány webovými stránkami, aby učinily uživatelský zážitek více efektivní.<br/><br/>\nZákon uvádí, že můžeme ukládat cookies na vašem zařízení, pokud jsou nezbytně nutné pro provoz této stránky. Pro všechny ostatní typy cookies potřebujeme vaše povolení.\n\nTato stránka používá různé typy cookies. Některé cookies jsou umístěny službami třetích stran, které se objevují na našich stránkách."
+            },
+            "buttons": {
+              "accept": "Přijmout vše",
+              "deny": "Zamítnout",
+              "more": "Další informace",
+              "save": "Uložit nastavení"
+            }
+          },
+          "secondLayer": {
+            "privacy": {
+              "title": "Nastavení ochrany osobních údajů",
+              "description": "Cookies jsou malé textové soubory, které mohou být používány webovými stránkami, aby učinily uživatelský zážitek více efektivní. Zákon uvádí, že můžeme ukládat cookies na vašem zařízení, pokud jsou nezbytně nutné pro provoz této stránky. Pro všechny ostatní typy cookies potřebujeme vaše povolení. Tato stránka používá různé typy cookies. Některé cookies jsou umístěny službami třetích stran, které se objevují na našich stránkách."
+            },
+            "buttons": {
+              "accept": "Přijmout vše",
+              "deny": "Zamítnout",
+              "save": "Uložit nastavení"
+            }
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.cinemacity.cz/cz/data-api-service/v1/10101/trailers/byCinemaId/1052",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "payload": {
+        "body": [
+          {
+            "filmId": "6712d3r1",
+            "filmName": "Královský balet: Romeo a Julie",
+            "filmLink": "https://www.cinemacity.cz/films/kralovsky-balet-romeo-a-julie/6712d3r1",
+            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
+          },
+          {
+            "filmId": "7568o2r1",
+            "filmName": "Královská opera: Tosca",
+            "filmLink": "https://www.cinemacity.cz/films/kralovska-opera-tosca/7568o2r1",
+            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
+          },
+          {
+            "filmId": "6003s2r1",
+            "filmName": "Královský balet: Labutí jezero",
+            "filmLink": "https://www.cinemacity.cz/films/kralovsky-balet-labuti-jezero/6003s2r1",
+            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
+          },
+          {
+            "filmId": "2509o3sx1",
+            "filmName": "Královská opera: Così fan tutte",
+            "filmLink": "https://www.cinemacity.cz/films/kralovska-opera-cosi-fan-tutte/2509o3sx1",
+            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
+          },
+          {
+            "filmId": "6721s2r1",
+            "filmName": "Královská opera: Soumrak bohů",
+            "filmLink": "https://www.cinemacity.cz/films/kralovska-opera-soumrak-bohu/6721s2r1",
+            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
+          },
+          {
+            "filmId": "0508o2sx1",
+            "filmName": "Pod Sněžkou",
+            "filmLink": "https://www.cinemacity.cz/films/pod-snezkou/0508o2sx1",
+            "videoLink": "https://www.youtube.com/watch?v=_EiT9XYTJU4"
+          },
+          {
+            "filmId": "1319o2sx2",
+            "filmName": "Expedice Galejník",
+            "filmLink": "https://www.cinemacity.cz/films/expedice-galejnik/1319o2sx2",
+            "videoLink": "https://www.youtube.com/watch?v=obVcJ-Od5pY"
+          },
+          {
+            "filmId": "4763s2r1",
+            "filmName": "Šťastný nový rok 3: Rozlučková párty",
+            "filmLink": "https://www.cinemacity.cz/films/stastny-novy-rok-3-rozluckova-party/4763s2r1",
+            "videoLink": "https://www.youtube.com/watch?v=sK8YFC7u-Ms"
+          },
+          {
+            "filmId": "0852o2sx1",
+            "filmName": "Nezkrotné princezny",
+            "filmLink": "https://www.cinemacity.cz/films/nezkrotne-princezny/0852o2sx1",
+            "videoLink": "https://www.youtube.com/watch?v=Fhtw-sBIKVc"
+          },
+          {
+            "filmId": "8534s2r",
+            "filmName": "Papírový tygr",
+            "filmLink": "https://www.cinemacity.cz/films/papirovy-tygr/8534s2r",
+            "videoLink": "https://www.youtube.com/watch?v=DfVsm8Oe5FA"
+          },
+          {
+            "filmId": "8414s2r",
+            "filmName": "Vlkodlak",
+            "filmLink": "https://www.cinemacity.cz/films/vlkodlak/8414s2r",
+            "videoLink": "https://www.youtube.com/watch?v=Fu_co1rYgVU"
+          },
+          {
+            "filmId": "0756o2sx1",
+            "filmName": "Kyvadlo",
+            "filmLink": "https://www.cinemacity.cz/films/kyvadlo/0756o2sx1",
+            "videoLink": "https://www.youtube.com/watch?v=tnEffUFv618"
+          },
+          {
+            "filmId": "2366s3sx1",
+            "filmName": "Jumanji: Velký útěk",
+            "filmLink": "https://www.cinemacity.cz/films/jumanji-velky-utek/2366s3sx1",
+            "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0"
+          },
+          {
+            "filmId": "0627s3sx1",
+            "filmName": "Lajna: Konečně film!",
+            "filmLink": "https://www.cinemacity.cz/films/lajna-konecne-film/0627s3sx1",
+            "videoLink": "https://www.youtube.com/watch?v=xSlefMRlDPs"
+          },
+          {
+            "filmId": "3457d3x1",
+            "filmName": "Angry Birds ve filmu 3",
+            "filmLink": "https://www.cinemacity.cz/films/angry-birds-ve-filmu-3/3457d3x1",
+            "videoLink": "https://www.youtube.com/watch?v=kuhzeaU_KMA"
+          },
+          {
+            "filmId": "7879s2r",
+            "filmName": "Avengers: Doomsday",
+            "filmLink": "https://www.cinemacity.cz/films/avengers-doomsday/7879s2r",
+            "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM"
+          },
+          {
+            "filmId": "8105s2r",
+            "filmName": "Duna: část třetí",
+            "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
+            "videoLink": "https://www.youtube.com/watch?v=As8PZIvtKBU"
+          },
+          {
+            "filmId": "0979o2sx1",
+            "filmName": "Kameňákovi",
+            "filmLink": "https://www.cinemacity.cz/films/kamenakovi/0979o2sx1",
+            "videoLink": "https://www.youtube.com/watch?v=uVtsQqDupwM"
+          },
+          {
+            "filmId": "8270s2r",
+            "filmName": "Asterix a Obelix: Království Núbie",
+            "filmLink": "https://www.cinemacity.cz/films/asterix-a-obelix-kralovstvi-nubie/8270s2r",
+            "videoLink": "https://www.youtube.com/watch?v=ha0rNxdueJc"
+          },
+          {
+            "filmId": "8346s2r",
+            "filmName": "Šílená noc 2",
+            "filmLink": "https://www.cinemacity.cz/films/silena-noc-2/8346s2r",
+            "videoLink": "https://www.youtube.com/watch?v=0Avn2QAxyMc"
+          },
+          {
+            "filmId": "8297s2r",
+            "filmName": "Hexe: Magický svět",
+            "filmLink": "https://www.cinemacity.cz/films/hexe-magicky-svet/8297s2r",
+            "videoLink": "https://www.youtube.com/watch?v=t6wFhSIJiyE"
+          },
+          {
+            "filmId": "7803s2r",
+            "filmName": "Hunger Games: Úsvit sklizně",
+            "filmLink": "https://www.cinemacity.cz/films/hunger-games-usvit-sklizne/7803s2r",
+            "videoLink": "https://www.youtube.com/watch?v=1UcYfRYGZyY"
+          },
+          {
+            "filmId": "8344s2r",
+            "filmName": "Ebenezer: Vánoční koleda",
+            "filmLink": "https://www.cinemacity.cz/films/ebenezer-vanocni-koleda/8344s2r",
+            "videoLink": "https://www.youtube.com/watch?v=4W_pfj-NYoA"
+          },
+          {
+            "filmId": "1093s3sx1",
+            "filmName": "Santova kouzelná dílna",
+            "filmLink": "https://www.cinemacity.cz/films/santova-kouzelna-dilna/1093s3sx1",
+            "videoLink": null
+          },
+          {
+            "filmId": "1520s2sx1",
+            "filmName": "Královský balet: Alenka v říši divů",
+            "filmLink": "https://www.cinemacity.cz/films/kralovsky-balet-alenka-v-risi-divu/1520s2sx1",
+            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.cinemacity.cz/mrest/heros/v1/hero/cinema-page?tenantId=10101&cinemaId=1052&locale=cs",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "payload": [
+        {
+          "itemKey": "bcb66e09-d86a-46c6-803c-248d4b1abfa6",
+          "itemPath": "/10101/home_page/main_area/Jumanji-pass",
+          "startDate": {
+            "year": 2026,
+            "month": "DECEMBER",
+            "dayOfMonth": 21,
+            "dayOfWeek": "MONDAY",
+            "era": "CE",
+            "monthValue": 12,
+            "leapYear": false,
+            "dayOfYear": 355,
+            "chronology": {
+              "id": "ISO",
+              "calendarType": "iso8601"
+            }
+          },
+          "endDate": {
+            "year": 2026,
+            "month": "DECEMBER",
+            "dayOfMonth": 27,
+            "dayOfWeek": "SUNDAY",
+            "era": "CE",
+            "monthValue": 12,
+            "leapYear": false,
+            "dayOfYear": 361,
+            "chronology": {
+              "id": "ISO",
+              "calendarType": "iso8601"
+            }
+          },
+          "label": "Jumanji pass",
+          "url": "https://www.cinemacity.cz/static/cs/cz/jumanji-pass",
+          "urlType": "_self",
+          "showButton": false,
+          "buttonTop": "280",
+          "buttonLeft": "730",
+          "imageDesktop": {
+            "itemKey": "jcr:7eaec257-f1ad-41d6-85e4-43e9315b25de",
+            "filename": "2000x390_JUMANJI_PASS_CZ_01.jpg",
+            "uri": "/magnoliaPublic/dam/jcr:7eaec257-f1ad-41d6-85e4-43e9315b25de",
+            "size": 483296,
+            "title": "",
+            "description": ""
+          },
+          "imageMobile": {
+            "itemKey": "jcr:93215948-6d9c-4257-aba4-6fad62ff3e76",
+            "filename": "768x423_JUMANJI_PASS_CZ_01.jpg",
+            "uri": "/magnoliaPublic/dam/jcr:93215948-6d9c-4257-aba4-6fad62ff3e76",
+            "size": 237272,
+            "title": "",
+            "description": ""
+          },
+          "imageThumbnail": {
+            "itemKey": "jcr:63708eef-7ee7-4bcf-a949-7b4c5c032652",
+            "filename": "100x100_JUMANJI_PASS_CZ_01.jpg",
+            "uri": "/magnoliaPublic/dam/jcr:63708eef-7ee7-4bcf-a949-7b4c5c032652",
+            "size": 8997,
+            "title": "",
+            "description": ""
+          },
+          "overlayText": "",
+          "videoUrl": ""
+        },
+        {
+          "itemKey": "97dd3662-99ef-4a25-bf85-f1734706760e",
+          "itemPath": "/10101/home_page/main_area/Duna-Merch",
+          "startDate": {
+            "year": 2026,
+            "month": "DECEMBER",
+            "dayOfMonth": 11,
+            "dayOfWeek": "FRIDAY",
+            "era": "CE",
+            "monthValue": 12,
+            "leapYear": false,
+            "dayOfYear": 345,
+            "chronology": {
+              "id": "ISO",
+              "calendarType": "iso8601"
+            }
+          },
+          "endDate": {
+            "year": 2026,
+            "month": "DECEMBER",
+            "dayOfMonth": 31,
+            "dayOfWeek": "THURSDAY",
+            "era": "CE",
+            "monthValue": 12,
+            "leapYear": false,
+            "dayOfYear": 365,
+            "chronology": {
+              "id": "ISO",
+              "calendarType": "iso8601"
+            }
+          },
+          "label": "Rodina",
+          "url": "",
+          "urlType": "_self",
+          "showButton": false,
+          "buttonTop": "280",
+          "buttonLeft": "730",
+          "imageDesktop": {
+            "itemKey": "jcr:ae6f0adf-8d30-4101-b18d-a2db1154fddc",
+            "filename": "2000x390_DUNE_MERCH_CZ_01.jpg",
+            "uri": "/magnoliaPublic/dam/jcr:ae6f0adf-8d30-4101-b18d-a2db1154fddc",
+            "size": 341503,
+            "title": "",
+            "description": ""
+          },
+          "imageMobile": {
+            "itemKey": "jcr:ff9bde89-e61e-452d-aebf-313e454324f6",
+            "filename": "768x423_DUNE_MERCH_CZ_01.jpg",
+            "uri": "/magnoliaPublic/dam/jcr:ff9bde89-e61e-452d-aebf-313e454324f6",
+            "size": 244877,
+            "title": "",
+            "description": ""
+          },
+          "imageThumbnail": {
+            "itemKey": "jcr:b20f47e2-af01-4ced-8764-6d23cf57c4e9",
+            "filename": "100x100_DUNE_MERCH_CZ_01.jpg",
+            "uri": "/magnoliaPublic/dam/jcr:b20f47e2-af01-4ced-8764-6d23cf57c4e9",
+            "size": 15605,
+            "title": "",
+            "description": ""
+          },
+          "overlayText": "",
+          "videoUrl": ""
+        },
+        {
+          "itemKey": "31dedaa8-e631-4157-9ca6-72c86493faa1",
+          "itemPath": "/10101/home_page/main_area/Avengers-merch",
+          "startDate": {
+            "year": 2026,
+            "month": "DECEMBER",
+            "dayOfMonth": 11,
+            "dayOfWeek": "FRIDAY",
+            "era": "CE",
+            "monthValue": 12,
+            "leapYear": false,
+            "dayOfYear": 345,
+            "chronology": {
+              "id": "ISO",
+              "calendarType": "iso8601"
+            }
+          },
+          "endDate": {
+            "year": 2026,
+            "month": "DECEMBER",
+            "dayOfMonth": 31,
+            "dayOfWeek": "THURSDAY",
+            "era": "CE",
+            "monthValue": 12,
+            "leapYear": false,
+            "dayOfYear": 365,
+            "chronology": {
+              "id": "ISO",
+              "calendarType": "iso8601"
+            }
+          },
+          "label": "Avengers merch",
+          "url": "",
+          "urlType": "_self",
+          "showButton": false,
+          "buttonTop": "280",
+          "buttonLeft": "730",
+          "imageDesktop": {
+            "itemKey": "jcr:e084bc57-e4a0-49e4-a184-f6a7bbd2fca8",
+            "filename": "2000x390_AVENGERS_DOOMSDAY_CZ_01.jpg",
+            "uri": "/magnoliaPublic/dam/jcr:e084bc57-e4a0-49e4-a184-f6a7bbd2fca8",
+            "size": 347484,
+            "title": "",
+            "description": ""
+          },
+          "imageMobile": {
+            "itemKey": "jcr:c3526f02-68e4-44d1-ad4f-2c0b934a3cbb",
+            "filename": "768x423_AVENGERS_DOOMSDAY_CZ_01.jpg",
+            "uri": "/magnoliaPublic/dam/jcr:c3526f02-68e4-44d1-ad4f-2c0b934a3cbb",
+            "size": 269599,
+            "title": "",
+            "description": ""
+          },
+          "imageThumbnail": {
+            "itemKey": "jcr:43ddc1fd-fbb4-431e-8312-f41782e17640",
+            "filename": "100x100_AVENGERS_DOOMSDAY_CZ_01_.jpg",
+            "uri": "/magnoliaPublic/dam/jcr:43ddc1fd-fbb4-431e-8312-f41782e17640",
+            "size": 18374,
+            "title": "",
+            "description": ""
+          },
+          "overlayText": "",
+          "videoUrl": ""
+        }
+      ]
     },
     {
       "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/cinemas/with-event/until/2027-12-23?attr=&lang=cs_CZ",
@@ -1368,6 +2712,43 @@
               "latitude": 50.658764,
               "longitude": 14.038765
             }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/dates/in-cinema/1052/until/2027-12-23?attr=&lang=cs_CZ",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "payload": {
+        "body": {
+          "dates": [
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-25",
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06",
+            "2027-01-12",
+            "2027-01-28",
+            "2027-01-29",
+            "2027-01-30",
+            "2027-01-31",
+            "2027-03-09",
+            "2027-04-06",
+            "2027-04-27",
+            "2027-05-25",
+            "2027-06-08",
+            "2027-06-22"
           ]
         }
       }
@@ -3889,8 +5270,8 @@
             "concert-film",
             "3d",
             "music",
-            "romantic-comedy",
             "sci-fi",
+            "romantic-comedy",
             "fairytale",
             "melodrama",
             "action",
@@ -3940,8 +5321,8 @@
             "ladies-night",
             "event",
             "road-movie",
-            "live",
             "screenx",
+            "live",
             "documentary",
             "horror",
             "original",
@@ -3964,111 +5345,12 @@
       }
     },
     {
-      "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/dates/in-cinema/1052/until/2027-12-23?attr=&lang=cs_CZ",
-      "status": 200,
-      "content_type": "application/json;charset=utf-8",
-      "payload": {
-        "body": {
-          "dates": [
-            "2026-12-23",
-            "2026-12-24",
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30",
-            "2026-12-31",
-            "2027-01-01",
-            "2027-01-02",
-            "2027-01-03",
-            "2027-01-04",
-            "2027-01-05",
-            "2027-01-06",
-            "2027-01-12",
-            "2027-01-28",
-            "2027-01-29",
-            "2027-01-30",
-            "2027-01-31",
-            "2027-03-09",
-            "2027-04-06",
-            "2027-04-27",
-            "2027-05-25",
-            "2027-06-08",
-            "2027-06-22"
-          ]
-        }
-      }
-    },
-    {
       "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1052/at-date/2026-12-23?attr=&lang=cs_CZ",
       "status": 200,
       "content_type": "application/json;charset=utf-8",
       "payload": {
         "body": {
           "films": [
-            {
-              "id": "3457d3x1",
-              "name": "Angry Birds ve filmu 3",
-              "length": 96,
-              "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/3457D3X1.jpg",
-              "videoLink": "https://www.youtube.com/watch?v=kuhzeaU_KMA",
-              "link": "https://www.cinemacity.cz/films/angry-birds-ve-filmu-3/3457d3x1",
-              "weight": 0,
-              "releaseYear": "2026",
-              "releaseDate": "2026-12-23T00:00:00",
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "attributeIds": [
-                "2d",
-                "adventure",
-                "animation",
-                "comedy",
-                "dubbed",
-                "dubbed-lang-cs",
-                "suitable-for-all"
-              ]
-            },
-            {
-              "id": "8270s2r",
-              "name": "Asterix a Obelix: Království Núbie",
-              "length": 86,
-              "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/8270S2R.jpg",
-              "videoLink": "https://www.youtube.com/watch?v=ha0rNxdueJc",
-              "link": "https://www.cinemacity.cz/films/asterix-a-obelix-kralovstvi-nubie/8270s2r",
-              "weight": 0,
-              "releaseYear": "2026",
-              "releaseDate": "2026-12-03T00:00:00",
-              "languages": {
-                "original": [
-                  "fr"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "attributeIds": [
-                "2d",
-                "action",
-                "adventure",
-                "animation",
-                "comedy",
-                "dubbed",
-                "dubbed-lang-cs",
-                "family",
-                "suitable-for-all"
-              ]
-            },
             {
               "id": "7879s2r",
               "name": "Avengers: Doomsday",
@@ -4135,39 +5417,6 @@
                 "drama",
                 "first-subbed-lang-cs",
                 "sci-fi",
-                "subbed"
-              ]
-            },
-            {
-              "id": "8344s2r",
-              "name": "Ebenezer: Vánoční koleda",
-              "length": 116,
-              "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-              "videoLink": "https://www.youtube.com/watch?v=4W_pfj-NYoA",
-              "link": "https://www.cinemacity.cz/films/ebenezer-vanocni-koleda/8344s2r",
-              "weight": 0,
-              "releaseYear": "2026",
-              "releaseDate": "2026-11-12T00:00:00",
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "drama",
-                "dubbed",
-                "dubbed-lang-cs",
-                "fantasy",
-                "first-subbed-lang-cs",
                 "subbed"
               ]
             },
@@ -4239,34 +5488,6 @@
               ]
             },
             {
-              "id": "0979o2sx1",
-              "name": "Kameňákovi",
-              "length": 94,
-              "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0979O2SX1.jpg",
-              "videoLink": "https://www.youtube.com/watch?v=uVtsQqDupwM",
-              "link": "https://www.cinemacity.cz/films/kamenakovi/0979o2sx1",
-              "weight": 0,
-              "releaseYear": "2026",
-              "releaseDate": "2026-12-10T00:00:00",
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "attributeIds": [
-                "2d",
-                "animation",
-                "dubbed",
-                "dubbed-lang-cs",
-                "suitable-for-all"
-              ]
-            },
-            {
               "id": "8346s2r",
               "name": "Šílená noc 2",
               "length": 110,
@@ -4297,1028 +5518,6 @@
             }
           ],
           "events": [
-            {
-              "id": "300419",
-              "filmId": "8105s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T11:40:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "drama",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300419?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300419",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300419?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300419?lang=cs",
-              "presentationCode": "300419",
-              "soldOut": false,
-              "availabilityRatio": 0.9178,
-              "auditorium": "Sál 01",
-              "auditoriumTinyName": "1"
-            },
-            {
-              "id": "291595",
-              "filmId": "8105s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T12:20:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "70-mm",
-                "action",
-                "adventure",
-                "drama",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/291595?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/291595",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/291595?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291595?lang=cs",
-              "presentationCode": "291595",
-              "soldOut": false,
-              "availabilityRatio": 0.1558,
-              "auditorium": "IMAX VOLVO",
-              "auditoriumTinyName": "IMAX"
-            },
-            {
-              "id": "295746",
-              "filmId": "7879s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T12:20:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "dubbed",
-                "dubbed-lang-cs",
-                "sci-fi"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/295746?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/295746",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/295746?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/295746?lang=cs",
-              "presentationCode": "295746",
-              "soldOut": false,
-              "availabilityRatio": 0.9602,
-              "auditorium": "Sál 06",
-              "auditoriumTinyName": "6"
-            },
-            {
-              "id": "300931",
-              "filmId": "2366s3sx1",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T12:20:00",
-              "attributeIds": [
-                "2d",
-                "action",
-                "adventure",
-                "comedy",
-                "fantasy",
-                "first-subbed-lang-cs",
-                "subbed",
-                "suitable-for-all"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300931?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300931",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300931?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300931?lang=cs",
-              "presentationCode": "300931",
-              "soldOut": false,
-              "availabilityRatio": 0.9861,
-              "auditorium": "Sál 04",
-              "auditoriumTinyName": "4"
-            },
-            {
-              "id": "300395",
-              "filmId": "7803s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T12:40:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300395?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300395",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300395?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300395?lang=cs",
-              "presentationCode": "300395",
-              "soldOut": false,
-              "availabilityRatio": 0.8538,
-              "auditorium": "Sál 03",
-              "auditoriumTinyName": "3"
-            },
-            {
-              "id": "300941",
-              "filmId": "0979o2sx1",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T12:50:00",
-              "attributeIds": [
-                "2d",
-                "animation",
-                "dubbed",
-                "dubbed-lang-cs",
-                "suitable-for-all"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300941?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300941",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300941?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300941?lang=cs",
-              "presentationCode": "300941",
-              "soldOut": false,
-              "availabilityRatio": 1.0,
-              "auditorium": "Sál 07",
-              "auditoriumTinyName": "7"
-            },
-            {
-              "id": "295745",
-              "filmId": "7879s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T13:50:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/295745?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/295745",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/295745?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/295745?lang=cs",
-              "presentationCode": "295745",
-              "soldOut": false,
-              "availabilityRatio": 0.8883,
-              "auditorium": "Sál 05",
-              "auditoriumTinyName": "5"
-            },
-            {
-              "id": "300944",
-              "filmId": "2366s3sx1",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T13:50:00",
-              "attributeIds": [
-                "2d",
-                "action",
-                "adventure",
-                "comedy",
-                "dubbed",
-                "dubbed-lang-cs",
-                "fantasy",
-                "suitable-for-all"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300944?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300944",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300944?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300944?lang=cs",
-              "presentationCode": "300944",
-              "soldOut": false,
-              "availabilityRatio": 0.8889,
-              "auditorium": "Sál 08",
-              "auditoriumTinyName": "8"
-            },
-            {
-              "id": "300407",
-              "filmId": "8344s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T14:10:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "drama",
-                "fantasy",
-                "first-subbed-lang-cs",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300407?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300407",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300407?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300407?lang=cs",
-              "presentationCode": "300407",
-              "soldOut": false,
-              "availabilityRatio": 1.0,
-              "auditorium": "Sál 02",
-              "auditoriumTinyName": "2"
-            },
-            {
-              "id": "295744",
-              "filmId": "8105s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T14:50:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "drama",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/295744?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/295744",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/295744?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/295744?lang=cs",
-              "presentationCode": "295744",
-              "soldOut": false,
-              "availabilityRatio": 0.8801,
-              "auditorium": "Sál 01",
-              "auditoriumTinyName": "1"
-            },
-            {
-              "id": "300359",
-              "filmId": "8270s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T15:00:00",
-              "attributeIds": [
-                "2d",
-                "action",
-                "adventure",
-                "animation",
-                "comedy",
-                "dubbed",
-                "dubbed-lang-cs",
-                "family",
-                "suitable-for-all"
-              ],
-              "languages": {
-                "original": [
-                  "fr"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300359?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300359",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300359?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300359?lang=cs",
-              "presentationCode": "300359",
-              "soldOut": false,
-              "availabilityRatio": 0.9871,
-              "auditorium": "Sál 07",
-              "auditoriumTinyName": "7"
-            },
-            {
-              "id": "300933",
-              "filmId": "2366s3sx1",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T15:00:00",
-              "attributeIds": [
-                "2d",
-                "action",
-                "adventure",
-                "comedy",
-                "fantasy",
-                "first-subbed-lang-cs",
-                "subbed",
-                "suitable-for-all"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300933?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300933",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300933?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300933?lang=cs",
-              "presentationCode": "300933",
-              "soldOut": false,
-              "availabilityRatio": 0.9792,
-              "auditorium": "Sál 04",
-              "auditoriumTinyName": "4"
-            },
-            {
-              "id": "291596",
-              "filmId": "8105s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T15:40:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "70-mm",
-                "action",
-                "adventure",
-                "drama",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/291596?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/291596",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/291596?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291596?lang=cs",
-              "presentationCode": "291596",
-              "soldOut": false,
-              "availabilityRatio": 0.1506,
-              "auditorium": "IMAX VOLVO",
-              "auditoriumTinyName": "IMAX"
-            },
-            {
-              "id": "295743",
-              "filmId": "7879s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T15:40:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "dubbed",
-                "dubbed-lang-cs",
-                "sci-fi"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/295743?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/295743",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/295743?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/295743?lang=cs",
-              "presentationCode": "295743",
-              "soldOut": false,
-              "availabilityRatio": 0.9425,
-              "auditorium": "Sál 06",
-              "auditoriumTinyName": "6"
-            },
-            {
-              "id": "300389",
-              "filmId": "8344s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T15:50:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "drama",
-                "dubbed",
-                "dubbed-lang-cs",
-                "fantasy"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300389?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300389",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300389?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300389?lang=cs",
-              "presentationCode": "300389",
-              "soldOut": false,
-              "availabilityRatio": 0.9308,
-              "auditorium": "Sál 03",
-              "auditoriumTinyName": "3"
-            },
-            {
-              "id": "291885",
-              "filmId": "2366s3sx1",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T16:30:00",
-              "attributeIds": [
-                "2d",
-                "action",
-                "adventure",
-                "comedy",
-                "dubbed",
-                "dubbed-lang-cs",
-                "fantasy",
-                "suitable-for-all"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/291885?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/291885",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/291885?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291885?lang=cs",
-              "presentationCode": "291885",
-              "soldOut": false,
-              "availabilityRatio": 0.8333,
-              "auditorium": "Sál 08",
-              "auditoriumTinyName": "8"
-            },
-            {
-              "id": "295740",
-              "filmId": "7879s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T16:40:00",
-              "attributeIds": [
-                "12-plus",
-                "3d",
-                "action",
-                "adventure",
-                "dubbed",
-                "dubbed-lang-cs",
-                "sci-fi"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/295740?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/295740",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/295740?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/295740?lang=cs",
-              "presentationCode": "295740",
-              "soldOut": false,
-              "availabilityRatio": 0.9172,
-              "auditorium": "Sál 02",
-              "auditoriumTinyName": "2"
-            },
-            {
-              "id": "300422",
-              "filmId": "3457d3x1",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T17:00:00",
-              "attributeIds": [
-                "2d",
-                "adventure",
-                "animation",
-                "comedy",
-                "dubbed",
-                "dubbed-lang-cs",
-                "suitable-for-all"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300422?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300422",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300422?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300422?lang=cs",
-              "presentationCode": "300422",
-              "soldOut": false,
-              "availabilityRatio": 0.9806,
-              "auditorium": "Sál 07",
-              "auditoriumTinyName": "7"
-            },
-            {
-              "id": "291506",
-              "filmId": "7879s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T17:20:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/291506?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/291506",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/291506?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291506?lang=cs",
-              "presentationCode": "291506",
-              "soldOut": false,
-              "availabilityRatio": 0.8827,
-              "auditorium": "Sál 05",
-              "auditoriumTinyName": "5"
-            },
-            {
-              "id": "291883",
-              "filmId": "2366s3sx1",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T17:40:00",
-              "attributeIds": [
-                "2d",
-                "action",
-                "adventure",
-                "comedy",
-                "fantasy",
-                "first-subbed-lang-cs",
-                "subbed",
-                "suitable-for-all"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/291883?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/291883",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/291883?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291883?lang=cs",
-              "presentationCode": "291883",
-              "soldOut": false,
-              "availabilityRatio": 0.9167,
-              "auditorium": "Sál 04",
-              "auditoriumTinyName": "4"
-            },
-            {
-              "id": "295741",
-              "filmId": "8105s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T18:00:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "drama",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/295741?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/295741",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/295741?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/295741?lang=cs",
-              "presentationCode": "295741",
-              "soldOut": false,
-              "availabilityRatio": 0.8425,
-              "auditorium": "Sál 01",
-              "auditoriumTinyName": "1"
-            },
-            {
-              "id": "300383",
-              "filmId": "7803s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T18:20:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/300383?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/300383",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/300383?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300383?lang=cs",
-              "presentationCode": "300383",
-              "soldOut": false,
-              "availabilityRatio": 0.8769,
-              "auditorium": "Sál 03",
-              "auditoriumTinyName": "3"
-            },
             {
               "id": "291508",
               "filmId": "7879s2r",
@@ -5361,57 +5560,9 @@
               "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291508?lang=cs",
               "presentationCode": "291508",
               "soldOut": false,
-              "availabilityRatio": 0.9779,
+              "availabilityRatio": 0.9292,
               "auditorium": "Sál 06",
               "auditoriumTinyName": "6"
-            },
-            {
-              "id": "291597",
-              "filmId": "8105s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-23",
-              "eventDateTime": "2026-12-23T19:00:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "70-mm",
-                "action",
-                "adventure",
-                "drama",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/291597?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/291597",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/291597?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291597?lang=cs",
-              "presentationCode": "291597",
-              "soldOut": false,
-              "availabilityRatio": 0.1013,
-              "auditorium": "IMAX VOLVO",
-              "auditoriumTinyName": "IMAX"
             },
             {
               "id": "300353",
@@ -5455,7 +5606,7 @@
               "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300353?lang=cs",
               "presentationCode": "300353",
               "soldOut": false,
-              "availabilityRatio": 0.9806,
+              "availabilityRatio": 0.9548,
               "auditorium": "Sál 07",
               "auditoriumTinyName": "7"
             },
@@ -5502,7 +5653,7 @@
               "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300946?lang=cs",
               "presentationCode": "300946",
               "soldOut": false,
-              "availabilityRatio": 0.9506,
+              "availabilityRatio": 0.9012,
               "auditorium": "Sál 08",
               "auditoriumTinyName": "8"
             },
@@ -5548,7 +5699,7 @@
               "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/300347?lang=cs",
               "presentationCode": "300347",
               "soldOut": false,
-              "availabilityRatio": 0.8828,
+              "availabilityRatio": 0.7862,
               "auditorium": "Sál 02",
               "auditoriumTinyName": "2"
             },
@@ -5595,7 +5746,7 @@
               "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291884?lang=cs",
               "presentationCode": "291884",
               "soldOut": false,
-              "availabilityRatio": 0.9826,
+              "availabilityRatio": 0.9757,
               "auditorium": "Sál 04",
               "auditoriumTinyName": "4"
             },
@@ -5641,7 +5792,7 @@
               "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291507?lang=cs",
               "presentationCode": "291507",
               "soldOut": false,
-              "availabilityRatio": 0.9302,
+              "availabilityRatio": 0.8994,
               "auditorium": "Sál 05",
               "auditoriumTinyName": "5"
             },
@@ -5688,7 +5839,7 @@
               "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/295742?lang=cs",
               "presentationCode": "295742",
               "soldOut": false,
-              "availabilityRatio": 0.976,
+              "availabilityRatio": 0.9623,
               "auditorium": "Sál 01",
               "auditoriumTinyName": "1"
             },
@@ -5781,7 +5932,7 @@
               "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291598?lang=cs",
               "presentationCode": "291598",
               "soldOut": false,
-              "availabilityRatio": 0.1636,
+              "availabilityRatio": 0.1714,
               "auditorium": "IMAX VOLVO",
               "auditoriumTinyName": "IMAX"
             }
@@ -6177,1350 +6328,6 @@
             "6712d3r1": [
               "2027-06-22"
             ]
-          }
-        }
-      }
-    },
-    {
-      "url": "https://www.cinemacity.cz/mrest/heros/v1/hero/cinema-page?tenantId=10101&cinemaId=1052&locale=cs",
-      "status": 200,
-      "content_type": "application/json;charset=utf-8",
-      "payload": [
-        {
-          "itemKey": "bcb66e09-d86a-46c6-803c-248d4b1abfa6",
-          "itemPath": "/10101/home_page/main_area/Jumanji-pass",
-          "startDate": {
-            "year": 2026,
-            "month": "DECEMBER",
-            "chronology": {
-              "id": "ISO",
-              "calendarType": "iso8601"
-            },
-            "dayOfMonth": 21,
-            "dayOfWeek": "MONDAY",
-            "era": "CE",
-            "monthValue": 12,
-            "leapYear": false,
-            "dayOfYear": 355
-          },
-          "endDate": {
-            "year": 2026,
-            "month": "DECEMBER",
-            "chronology": {
-              "id": "ISO",
-              "calendarType": "iso8601"
-            },
-            "dayOfMonth": 27,
-            "dayOfWeek": "SUNDAY",
-            "era": "CE",
-            "monthValue": 12,
-            "leapYear": false,
-            "dayOfYear": 361
-          },
-          "label": "Jumanji pass",
-          "url": "https://www.cinemacity.cz/static/cs/cz/jumanji-pass",
-          "urlType": "_self",
-          "showButton": false,
-          "buttonTop": "280",
-          "buttonLeft": "730",
-          "imageDesktop": {
-            "itemKey": "jcr:7eaec257-f1ad-41d6-85e4-43e9315b25de",
-            "filename": "2000x390_JUMANJI_PASS_CZ_01.jpg",
-            "uri": "/magnoliaPublic/dam/jcr:7eaec257-f1ad-41d6-85e4-43e9315b25de",
-            "size": 483296,
-            "title": "",
-            "description": ""
-          },
-          "imageMobile": {
-            "itemKey": "jcr:93215948-6d9c-4257-aba4-6fad62ff3e76",
-            "filename": "768x423_JUMANJI_PASS_CZ_01.jpg",
-            "uri": "/magnoliaPublic/dam/jcr:93215948-6d9c-4257-aba4-6fad62ff3e76",
-            "size": 237272,
-            "title": "",
-            "description": ""
-          },
-          "imageThumbnail": {
-            "itemKey": "jcr:63708eef-7ee7-4bcf-a949-7b4c5c032652",
-            "filename": "100x100_JUMANJI_PASS_CZ_01.jpg",
-            "uri": "/magnoliaPublic/dam/jcr:63708eef-7ee7-4bcf-a949-7b4c5c032652",
-            "size": 8997,
-            "title": "",
-            "description": ""
-          },
-          "overlayText": "",
-          "videoUrl": ""
-        },
-        {
-          "itemKey": "97dd3662-99ef-4a25-bf85-f1734706760e",
-          "itemPath": "/10101/home_page/main_area/Duna-Merch",
-          "startDate": {
-            "year": 2026,
-            "month": "DECEMBER",
-            "chronology": {
-              "id": "ISO",
-              "calendarType": "iso8601"
-            },
-            "dayOfMonth": 11,
-            "dayOfWeek": "FRIDAY",
-            "era": "CE",
-            "monthValue": 12,
-            "leapYear": false,
-            "dayOfYear": 345
-          },
-          "endDate": {
-            "year": 2026,
-            "month": "DECEMBER",
-            "chronology": {
-              "id": "ISO",
-              "calendarType": "iso8601"
-            },
-            "dayOfMonth": 31,
-            "dayOfWeek": "THURSDAY",
-            "era": "CE",
-            "monthValue": 12,
-            "leapYear": false,
-            "dayOfYear": 365
-          },
-          "label": "Rodina",
-          "url": "",
-          "urlType": "_self",
-          "showButton": false,
-          "buttonTop": "280",
-          "buttonLeft": "730",
-          "imageDesktop": {
-            "itemKey": "jcr:ae6f0adf-8d30-4101-b18d-a2db1154fddc",
-            "filename": "2000x390_DUNE_MERCH_CZ_01.jpg",
-            "uri": "/magnoliaPublic/dam/jcr:ae6f0adf-8d30-4101-b18d-a2db1154fddc",
-            "size": 341503,
-            "title": "",
-            "description": ""
-          },
-          "imageMobile": {
-            "itemKey": "jcr:ff9bde89-e61e-452d-aebf-313e454324f6",
-            "filename": "768x423_DUNE_MERCH_CZ_01.jpg",
-            "uri": "/magnoliaPublic/dam/jcr:ff9bde89-e61e-452d-aebf-313e454324f6",
-            "size": 244877,
-            "title": "",
-            "description": ""
-          },
-          "imageThumbnail": {
-            "itemKey": "jcr:b20f47e2-af01-4ced-8764-6d23cf57c4e9",
-            "filename": "100x100_DUNE_MERCH_CZ_01.jpg",
-            "uri": "/magnoliaPublic/dam/jcr:b20f47e2-af01-4ced-8764-6d23cf57c4e9",
-            "size": 15605,
-            "title": "",
-            "description": ""
-          },
-          "overlayText": "",
-          "videoUrl": ""
-        },
-        {
-          "itemKey": "31dedaa8-e631-4157-9ca6-72c86493faa1",
-          "itemPath": "/10101/home_page/main_area/Avengers-merch",
-          "startDate": {
-            "year": 2026,
-            "month": "DECEMBER",
-            "chronology": {
-              "id": "ISO",
-              "calendarType": "iso8601"
-            },
-            "dayOfMonth": 11,
-            "dayOfWeek": "FRIDAY",
-            "era": "CE",
-            "monthValue": 12,
-            "leapYear": false,
-            "dayOfYear": 345
-          },
-          "endDate": {
-            "year": 2026,
-            "month": "DECEMBER",
-            "chronology": {
-              "id": "ISO",
-              "calendarType": "iso8601"
-            },
-            "dayOfMonth": 31,
-            "dayOfWeek": "THURSDAY",
-            "era": "CE",
-            "monthValue": 12,
-            "leapYear": false,
-            "dayOfYear": 365
-          },
-          "label": "Avengers merch",
-          "url": "",
-          "urlType": "_self",
-          "showButton": false,
-          "buttonTop": "280",
-          "buttonLeft": "730",
-          "imageDesktop": {
-            "itemKey": "jcr:e084bc57-e4a0-49e4-a184-f6a7bbd2fca8",
-            "filename": "2000x390_AVENGERS_DOOMSDAY_CZ_01.jpg",
-            "uri": "/magnoliaPublic/dam/jcr:e084bc57-e4a0-49e4-a184-f6a7bbd2fca8",
-            "size": 347484,
-            "title": "",
-            "description": ""
-          },
-          "imageMobile": {
-            "itemKey": "jcr:c3526f02-68e4-44d1-ad4f-2c0b934a3cbb",
-            "filename": "768x423_AVENGERS_DOOMSDAY_CZ_01.jpg",
-            "uri": "/magnoliaPublic/dam/jcr:c3526f02-68e4-44d1-ad4f-2c0b934a3cbb",
-            "size": 269599,
-            "title": "",
-            "description": ""
-          },
-          "imageThumbnail": {
-            "itemKey": "jcr:43ddc1fd-fbb4-431e-8312-f41782e17640",
-            "filename": "100x100_AVENGERS_DOOMSDAY_CZ_01_.jpg",
-            "uri": "/magnoliaPublic/dam/jcr:43ddc1fd-fbb4-431e-8312-f41782e17640",
-            "size": 18374,
-            "title": "",
-            "description": ""
-          },
-          "overlayText": "",
-          "videoUrl": ""
-        }
-      ]
-    },
-    {
-      "url": "https://www.cinemacity.cz/cz/data-api-service/v1/10101/trailers/byCinemaId/1052",
-      "status": 200,
-      "content_type": "application/json;charset=utf-8",
-      "payload": {
-        "body": [
-          {
-            "filmId": "6712d3r1",
-            "filmName": "Královský balet: Romeo a Julie",
-            "filmLink": "https://www.cinemacity.cz/films/kralovsky-balet-romeo-a-julie/6712d3r1",
-            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
-          },
-          {
-            "filmId": "7568o2r1",
-            "filmName": "Královská opera: Tosca",
-            "filmLink": "https://www.cinemacity.cz/films/kralovska-opera-tosca/7568o2r1",
-            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
-          },
-          {
-            "filmId": "6003s2r1",
-            "filmName": "Královský balet: Labutí jezero",
-            "filmLink": "https://www.cinemacity.cz/films/kralovsky-balet-labuti-jezero/6003s2r1",
-            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
-          },
-          {
-            "filmId": "2509o3sx1",
-            "filmName": "Královská opera: Così fan tutte",
-            "filmLink": "https://www.cinemacity.cz/films/kralovska-opera-cosi-fan-tutte/2509o3sx1",
-            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
-          },
-          {
-            "filmId": "6721s2r1",
-            "filmName": "Královská opera: Soumrak bohů",
-            "filmLink": "https://www.cinemacity.cz/films/kralovska-opera-soumrak-bohu/6721s2r1",
-            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
-          },
-          {
-            "filmId": "0508o2sx1",
-            "filmName": "Pod Sněžkou",
-            "filmLink": "https://www.cinemacity.cz/films/pod-snezkou/0508o2sx1",
-            "videoLink": "https://www.youtube.com/watch?v=_EiT9XYTJU4"
-          },
-          {
-            "filmId": "1319o2sx2",
-            "filmName": "Expedice Galejník",
-            "filmLink": "https://www.cinemacity.cz/films/expedice-galejnik/1319o2sx2",
-            "videoLink": "https://www.youtube.com/watch?v=obVcJ-Od5pY"
-          },
-          {
-            "filmId": "4763s2r1",
-            "filmName": "Šťastný nový rok 3: Rozlučková párty",
-            "filmLink": "https://www.cinemacity.cz/films/stastny-novy-rok-3-rozluckova-party/4763s2r1",
-            "videoLink": "https://www.youtube.com/watch?v=sK8YFC7u-Ms"
-          },
-          {
-            "filmId": "0852o2sx1",
-            "filmName": "Nezkrotné princezny",
-            "filmLink": "https://www.cinemacity.cz/films/nezkrotne-princezny/0852o2sx1",
-            "videoLink": "https://www.youtube.com/watch?v=Fhtw-sBIKVc"
-          },
-          {
-            "filmId": "8534s2r",
-            "filmName": "Papírový tygr",
-            "filmLink": "https://www.cinemacity.cz/films/papirovy-tygr/8534s2r",
-            "videoLink": "https://www.youtube.com/watch?v=DfVsm8Oe5FA"
-          },
-          {
-            "filmId": "8414s2r",
-            "filmName": "Vlkodlak",
-            "filmLink": "https://www.cinemacity.cz/films/vlkodlak/8414s2r",
-            "videoLink": "https://www.youtube.com/watch?v=Fu_co1rYgVU"
-          },
-          {
-            "filmId": "0756o2sx1",
-            "filmName": "Kyvadlo",
-            "filmLink": "https://www.cinemacity.cz/films/kyvadlo/0756o2sx1",
-            "videoLink": "https://www.youtube.com/watch?v=tnEffUFv618"
-          },
-          {
-            "filmId": "2366s3sx1",
-            "filmName": "Jumanji: Velký útěk",
-            "filmLink": "https://www.cinemacity.cz/films/jumanji-velky-utek/2366s3sx1",
-            "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0"
-          },
-          {
-            "filmId": "0627s3sx1",
-            "filmName": "Lajna: Konečně film!",
-            "filmLink": "https://www.cinemacity.cz/films/lajna-konecne-film/0627s3sx1",
-            "videoLink": "https://www.youtube.com/watch?v=xSlefMRlDPs"
-          },
-          {
-            "filmId": "3457d3x1",
-            "filmName": "Angry Birds ve filmu 3",
-            "filmLink": "https://www.cinemacity.cz/films/angry-birds-ve-filmu-3/3457d3x1",
-            "videoLink": "https://www.youtube.com/watch?v=kuhzeaU_KMA"
-          },
-          {
-            "filmId": "7879s2r",
-            "filmName": "Avengers: Doomsday",
-            "filmLink": "https://www.cinemacity.cz/films/avengers-doomsday/7879s2r",
-            "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM"
-          },
-          {
-            "filmId": "8105s2r",
-            "filmName": "Duna: část třetí",
-            "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
-            "videoLink": "https://www.youtube.com/watch?v=As8PZIvtKBU"
-          },
-          {
-            "filmId": "0979o2sx1",
-            "filmName": "Kameňákovi",
-            "filmLink": "https://www.cinemacity.cz/films/kamenakovi/0979o2sx1",
-            "videoLink": "https://www.youtube.com/watch?v=uVtsQqDupwM"
-          },
-          {
-            "filmId": "8270s2r",
-            "filmName": "Asterix a Obelix: Království Núbie",
-            "filmLink": "https://www.cinemacity.cz/films/asterix-a-obelix-kralovstvi-nubie/8270s2r",
-            "videoLink": "https://www.youtube.com/watch?v=ha0rNxdueJc"
-          },
-          {
-            "filmId": "8346s2r",
-            "filmName": "Šílená noc 2",
-            "filmLink": "https://www.cinemacity.cz/films/silena-noc-2/8346s2r",
-            "videoLink": "https://www.youtube.com/watch?v=0Avn2QAxyMc"
-          },
-          {
-            "filmId": "8297s2r",
-            "filmName": "Hexe: Magický svět",
-            "filmLink": "https://www.cinemacity.cz/films/hexe-magicky-svet/8297s2r",
-            "videoLink": "https://www.youtube.com/watch?v=t6wFhSIJiyE"
-          },
-          {
-            "filmId": "7803s2r",
-            "filmName": "Hunger Games: Úsvit sklizně",
-            "filmLink": "https://www.cinemacity.cz/films/hunger-games-usvit-sklizne/7803s2r",
-            "videoLink": "https://www.youtube.com/watch?v=1UcYfRYGZyY"
-          },
-          {
-            "filmId": "8344s2r",
-            "filmName": "Ebenezer: Vánoční koleda",
-            "filmLink": "https://www.cinemacity.cz/films/ebenezer-vanocni-koleda/8344s2r",
-            "videoLink": "https://www.youtube.com/watch?v=4W_pfj-NYoA"
-          },
-          {
-            "filmId": "1093s3sx1",
-            "filmName": "Santova kouzelná dílna",
-            "filmLink": "https://www.cinemacity.cz/films/santova-kouzelna-dilna/1093s3sx1",
-            "videoLink": null
-          },
-          {
-            "filmId": "1520s2sx1",
-            "filmName": "Královský balet: Alenka v říši divů",
-            "filmLink": "https://www.cinemacity.cz/films/kralovsky-balet-alenka-v-risi-divu/1520s2sx1",
-            "videoLink": "https://www.youtube.com/watch?v=PXE-bhKF1Ug"
-          }
-        ]
-      }
-    },
-    {
-      "url": "https://v1.api.service.cmp.usercentrics.eu/latest/core/A1WRS51BB4TT7A",
-      "status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "payload": {
-        "id": "A1WRS51BB4TT7A",
-        "version": "6.1.31",
-        "languages": [
-          "cs",
-          "en"
-        ],
-        "crossDomainConsentSharingEnabled": true,
-        "enableBotDetection": true,
-        "allowedDomains": {
-          "list": [
-            "cinemacity.cz",
-            "tickets.cinemacity.cz",
-            "*.usercentrics-sandbox.eu",
-            "*.usercentrics-staging.eu",
-            "*.usercentrics.eu",
-            "*.usercentrics-develop.eu",
-            "storage.googleapis.com/usercentrics-integration-test-browser-ui/*",
-            "usercentrics-integration-test-browser-ui.storage.googleapis.com/*",
-            "*.appetize.io/embed/*"
-          ]
-        },
-        "cmp": {
-          "version": "4.38.0",
-          "type": "gdpr"
-        },
-        "testDomains": [
-          {
-            "testDomain": "stg.cinemacity.cz",
-            "scanConfigDomainRef": "cinemacity.cz"
-          }
-        ]
-      }
-    },
-    {
-      "url": "https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/cs/GDPR/A1WRS51BB4TT7A/6.1.31/6.1.31?isOutsideRegion=true",
-      "status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "payload": {
-        "ui": {
-          "closedView": "none",
-          "theme": "cb",
-          "language": "cs",
-          "reshowAfterDays": 366,
-          "dpsDisplayFormat": "ALL",
-          "poweredByLogo": "UC",
-          "lifecycleStatus": "active",
-          "gpcSignalHonoured": false
-        },
-        "languages": {
-          "languages": {
-            "cs": {
-              "name": "Čeština"
-            },
-            "en": {
-              "name": "English"
-            }
-          }
-        },
-        "core": {
-          "dataLayers": [
-            "dataLayer"
-          ],
-          "analyticsEnabled": true,
-          "googleConsentModeEnabled": true,
-          "advertiserConsentModeEnabled": true
-        },
-        "setting": {
-          "id": "A1WRS51BB4TT7A",
-          "version": "6.1.31",
-          "type": "GDPR"
-        },
-        "ageVerification": {
-          "enabled": false,
-          "ageThreshold": 18,
-          "verificationMethod": "yesno",
-          "backgroundColor": "",
-          "backgroundOpacity": 70,
-          "aboveAgeBackgroundColor": "",
-          "aboveAgeTextColor": "",
-          "underAgeBackgroundColor": "",
-          "underAgeTextColor": "",
-          "redirectUrl": "",
-          "logoUrl": "",
-          "logoSize": 32,
-          "logoAltTag": "",
-          "contentTitle": "Musíme ověřit váš věk",
-          "contentText": "Pro přístup k obsahu tohoto webu musíte splňovat požadavek na minimální věk.",
-          "buttonOverAgeText": "Je mi 18 nebo více let",
-          "buttonUnderAgeText": "Je mi méně než 18 let"
-        },
-        "dps": {
-          "categories": {
-            "marketing": {
-              "name": "Marketing",
-              "dps": {
-                "XYQZBUojc": false,
-                "9V8bg4D63": false,
-                "S1_9Vsuj-Q": false,
-                "LykAT-gy": false,
-                "ko1w5PpFl": false
-              },
-              "state": "ALL_DENIED"
-            },
-            "functional": {
-              "name": "Funkční",
-              "dps": {
-                "HkIVcNiuoZX": false,
-                "S1pcEj_jZX": false,
-                "BJ59EidsWQ": false,
-                "SkPc5EjOsWm": false,
-                "BJz7qNsdj-7": false,
-                "HkPBYFofN": false,
-                "Hko_qNsui-Q": false,
-                "H1PKqNodoWQ": false,
-                "J39GyuWQq": false
-              },
-              "state": "ALL_DENIED"
-            },
-            "essential": {
-              "name": "Nezbytné",
-              "dps": {
-                "H1Vl5NidjWX": true,
-                "rJJjcVouoZ7": true
-              },
-              "essential": true,
-              "state": "ALL_ACCEPTED"
-            },
-            "customcategory-8ee90b89-c618-44a4-b4b5-f0d7a8e26cf0": {
-              "name": "Analytics",
-              "dps": {
-                "HkocEodjb7": false,
-                "H1RKcVjuo-X": false
-              },
-              "state": "ALL_DENIED"
-            }
-          },
-          "services": {
-            "rJJjcVouoZ7": {
-              "name": "gstatic.com",
-              "version": "8.3.7",
-              "category": "essential",
-              "essential": true,
-              "consent": {
-                "given": true,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "a8d0aadbb9c340197362e670095e694c50d28beee1605603442fbce10fb7b7d7"
-            },
-            "H1Vl5NidjWX": {
-              "name": "Usercentrics Consent Management Platform",
-              "version": "40.18.48",
-              "category": "essential",
-              "essential": true,
-              "consent": {
-                "given": true,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "b371eb2fc592043cb547bb8467db686ad5ec44b873a9c71196e042a7889b482f"
-            },
-            "J39GyuWQq": {
-              "name": "Amazon Web Services",
-              "version": "12.4.7",
-              "category": "functional",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "9cdcf10ad68db8f1b814b4cad505eb59ed88cbabdf1b075841429996bcb9c69b"
-            },
-            "HkIVcNiuoZX": {
-              "name": "Cloudflare",
-              "version": "6.3.16",
-              "category": "functional",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "b7e68996590ca0a6e88ee95ab29b0ef870f57eba750d06cf17799510896f8f84"
-            },
-            "LykAT-gy": {
-              "name": "Conversion Linker",
-              "version": "3.4.6",
-              "category": "marketing",
-              "essential": false,
-              "gcm": {
-                "adStorage": true
-              },
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "eef54601e70605c81b922aeaae53cd47f3e8672d6d9a815c0a6f37fb80120152"
-            },
-            "H1RKcVjuo-X": {
-              "name": "Crazy Egg",
-              "version": "5.1.3",
-              "category": "customcategory-8ee90b89-c618-44a4-b4b5-f0d7a8e26cf0",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "f3ccead7cef6d51de3c837c17b8dbb510e65cecdef4beabb95f3dd921cba9695"
-            },
-            "9V8bg4D63": {
-              "name": "DoubleClick Ad",
-              "version": "9.6.18",
-              "category": "marketing",
-              "essential": false,
-              "gcm": {
-                "adStorage": true
-              },
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "ae1a21e7a2ebdd1123a15edf1642421dfcb6eb6f28dd4b2a496d173765c3da0d"
-            },
-            "ko1w5PpFl": {
-              "name": "Facebook Pixel",
-              "version": "23.12.23",
-              "category": "marketing",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "b647d8a9a87cf75f5653dabba2440f992e49592ba45d9def576c2be19398955d"
-            },
-            "XYQZBUojc": {
-              "name": "Facebook Social Plugins",
-              "version": "9.6.4",
-              "category": "marketing",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "87d6f603c5b3069ed90edbdb07f22617d4f6611568cf3acfce61cc071b39e480"
-            },
-            "S1_9Vsuj-Q": {
-              "name": "Google Ads",
-              "version": "15.8.34",
-              "category": "marketing",
-              "essential": false,
-              "gcm": {
-                "adStorage": true
-              },
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "eddb301294bbbbb9ab7ece96b8e925222a3e5f118072c12006581b7d176f11fa"
-            },
-            "H1PKqNodoWQ": {
-              "name": "Google AJAX",
-              "version": "6.4.3",
-              "category": "functional",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "a10a3c27625ceb0229eea80bb63fea298f95b89e5204ca362a484dd6df6d8d93"
-            },
-            "HkocEodjb7": {
-              "name": "Google Analytics",
-              "version": "52.11.48",
-              "category": "customcategory-8ee90b89-c618-44a4-b4b5-f0d7a8e26cf0",
-              "essential": false,
-              "gcm": {
-                "analyticsStorage": true
-              },
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "19204a3fc4ee51d4470c25deea050311a4ee22393bf16f1ea341e4216f1176dd"
-            },
-            "HkPBYFofN": {
-              "name": "Google Fonts",
-              "version": "10.3.2",
-              "category": "functional",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "dd659e6d8e059f50fabdd723aa71f2cf6e562f8dd2e53d3b4ceea5710ea207b3"
-            },
-            "S1pcEj_jZX": {
-              "name": "Google Maps",
-              "version": "21.10.12",
-              "category": "functional",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "7074e9fddd7317e3df950ca1d05a022033706727bd11fd228b4b6981a65e39ca"
-            },
-            "SkPc5EjOsWm": {
-              "name": "Google Syndication",
-              "version": "6.2.3",
-              "category": "functional",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "94ae5251785cadded9fb28ca825d7d2c168cf492f312489c9e94abd6330a1375"
-            },
-            "BJ59EidsWQ": {
-              "name": "Google Tag Manager",
-              "version": "25.7.31",
-              "category": "functional",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "e94ccc0e93693c8e8954ee9c3b5257d0ee1a1c4e878cfebb206657ad26314479"
-            },
-            "Hko_qNsui-Q": {
-              "name": "reCAPTCHA",
-              "version": "14.5.16",
-              "category": "functional",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "c554d5495abf2487fa7459df56d0c4ee7faa8a8054061b38c557c12699920943"
-            },
-            "BJz7qNsdj-7": {
-              "name": "YouTube Video",
-              "version": "15.8.22",
-              "category": "functional",
-              "essential": false,
-              "consent": {
-                "given": false,
-                "type": "IMPLICIT"
-              },
-              "subservices": {},
-              "processorId": "68631717e005c28cefa69d51a8ce877f325be1640dd285200b0f11fdf29af6cd"
-            }
-          },
-          "granularConsentDisabled": false
-        },
-        "gcm": {
-          "developerId": "developer_id.dOThhZD"
-        },
-        "theme": {
-          "privacyButton": {
-            "default": {
-              "position": "left",
-              "size": 64,
-              "pages": [],
-              "icon": {
-                "url": "https://img.usercentrics.eu/misc/icon-fingerprint.svg",
-                "type": "fingerprint"
-              }
-            },
-            "screens": {
-              "mobile": {
-                "size": 44
-              }
-            }
-          },
-          "cmp": {
-            "default": {
-              "layout": {
-                "template": "BAR",
-                "position": "bottom"
-              },
-              "elements": {
-                "logo": {
-                  "url": "https://www.cinemacity.cz/xmedia/img/10101/logo.png",
-                  "alt": "Cinema City Czechia"
-                },
-                "buttons": {
-                  "borderRadius": "50px",
-                  "order": [
-                    [
-                      "deny",
-                      "save",
-                      "accept"
-                    ]
-                  ]
-                }
-              },
-              "visibility": {
-                "showCategoriesToggles": true,
-                "showMoreInformationLink": true
-              },
-              "typography": {
-                "font": "Roboto"
-              },
-              "colors": {
-                "light": {
-                  "main": {
-                    "primary": "#0045A5",
-                    "neutral": "#ffffff",
-                    "text": "#696969",
-                    "border": "#DDDDDD"
-                  },
-                  "links": {
-                    "anchor": "#f5821e",
-                    "icon": "#f5821e"
-                  },
-                  "buttons": {
-                    "accept": {
-                      "background": "#f5821e",
-                      "text": "#FFFFFF"
-                    },
-                    "deny": {
-                      "background": "#FFFFFF",
-                      "text": "#696969"
-                    },
-                    "save": {
-                      "background": "#FFFFFF",
-                      "text": "#696969"
-                    },
-                    "ok": {
-                      "background": "#F5F5F5",
-                      "text": "#303030"
-                    }
-                  },
-                  "cmp": {
-                    "background": "#FFFFFF",
-                    "overlay": "#333333",
-                    "scrollbarThumb": "#c3c3c3"
-                  },
-                  "tabs": {
-                    "containerBackground": "#fff",
-                    "tabInactive": "#696969",
-                    "tabActive": "#696969"
-                  },
-                  "toggle": {
-                    "background": {
-                      "active": "#f5821e",
-                      "inactive": "#d5d5d5"
-                    }
-                  }
-                }
-              }
-            },
-            "screens": {
-              "desktop": {
-                "first": {
-                  "features": {
-                    "denyConsentsOnClose": false
-                  }
-                },
-                "second": {
-                  "layout": {
-                    "position": "center"
-                  },
-                  "elements": {
-                    "buttons": {
-                      "order": [
-                        [
-                          "deny",
-                          "save",
-                          "accept"
-                        ]
-                      ]
-                    }
-                  },
-                  "visibility": {
-                    "hideDataProcessingServices": false,
-                    "hideServicesToggles": false,
-                    "hideLanguageSwitch": false
-                  }
-                }
-              },
-              "mobile": {
-                "base": {
-                  "elements": {
-                    "buttons": {
-                      "order": [
-                        [
-                          "deny"
-                        ],
-                        [
-                          "save"
-                        ],
-                        [
-                          "accept"
-                        ]
-                      ]
-                    }
-                  }
-                },
-                "second": {
-                  "elements": {
-                    "buttons": {
-                      "order": [
-                        [
-                          "deny"
-                        ],
-                        [
-                          "save"
-                        ],
-                        [
-                          "accept"
-                        ]
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "custom": {
-            "css": ".cmp.cb.bottom.desktop .main-wrapper #center-container .cb-toggles {\r\n  margin-top: 2em;\r\n}\r\n\r\n.buttons .save.uc-save-button,\r\n.buttons .deny.uc-deny-button {\r\n  border: solid 2px #f5821e;\r\n}"
-          }
-        },
-        "consent": {
-          "controllerId": "",
-          "createdAt": 0,
-          "language": "cs",
-          "required": true,
-          "setting": {
-            "id": "A1WRS51BB4TT7A",
-            "version": "6.1.31",
-            "type": "GDPR"
-          },
-          "updatedAt": 0,
-          "updatedBy": "onInitialPageLoad",
-          "type": "IMPLICIT",
-          "version": 1,
-          "status": "ALL_DENIED",
-          "hash": "",
-          "serviceIds": []
-        },
-        "i18n": {
-          "categories": {
-            "marketing": {
-              "description": "Tyto technologie používají inzerenti k zobrazování cílených reklam.",
-              "name": "Marketing",
-              "id": "marketing"
-            },
-            "functional": {
-              "description": "Tyto technologie nám umožňují analyzovat chování uživatelů za účelem měření a zlepšování výkonu.",
-              "name": "Funkční",
-              "id": "functional"
-            },
-            "essential": {
-              "description": "Tyto technologie jsou nezbytné pro aktivaci základních funkcí našich služeb.",
-              "name": "Nezbytné",
-              "id": "essential"
-            },
-            "customcategory-8ee90b89-c618-44a4-b4b5-f0d7a8e26cf0": {
-              "description": "",
-              "name": "Analytics",
-              "id": "customcategory-8ee90b89-c618-44a4-b4b5-f0d7a8e26cf0"
-            }
-          },
-          "services": {
-            "H1Vl5NidjWX": {
-              "description": "",
-              "id": "H1Vl5NidjWX",
-              "legalBasis": [],
-              "name": "Usercentrics Consent Management Platform"
-            },
-            "HkIVcNiuoZX": {
-              "description": "",
-              "id": "HkIVcNiuoZX",
-              "legalBasis": [],
-              "name": "Cloudflare"
-            },
-            "S1pcEj_jZX": {
-              "description": "",
-              "id": "S1pcEj_jZX",
-              "legalBasis": [],
-              "name": "Google Maps"
-            },
-            "BJ59EidsWQ": {
-              "description": "",
-              "id": "BJ59EidsWQ",
-              "legalBasis": [],
-              "name": "Google Tag Manager"
-            },
-            "XYQZBUojc": {
-              "description": "",
-              "id": "XYQZBUojc",
-              "legalBasis": [],
-              "name": "Facebook Social Plugins"
-            },
-            "SkPc5EjOsWm": {
-              "description": "",
-              "id": "SkPc5EjOsWm",
-              "legalBasis": [],
-              "name": "Google Syndication"
-            },
-            "BJz7qNsdj-7": {
-              "description": "",
-              "id": "BJz7qNsdj-7",
-              "legalBasis": [],
-              "name": "YouTube Video"
-            },
-            "HkocEodjb7": {
-              "description": "",
-              "id": "HkocEodjb7",
-              "legalBasis": [],
-              "name": "Google Analytics"
-            },
-            "HkPBYFofN": {
-              "description": "",
-              "id": "HkPBYFofN",
-              "legalBasis": [],
-              "name": "Google Fonts"
-            },
-            "Hko_qNsui-Q": {
-              "description": "",
-              "id": "Hko_qNsui-Q",
-              "legalBasis": [],
-              "name": "reCAPTCHA"
-            },
-            "H1PKqNodoWQ": {
-              "description": "",
-              "id": "H1PKqNodoWQ",
-              "legalBasis": [],
-              "name": "Google AJAX"
-            },
-            "rJJjcVouoZ7": {
-              "description": "",
-              "id": "rJJjcVouoZ7",
-              "legalBasis": [],
-              "name": "gstatic.com"
-            },
-            "9V8bg4D63": {
-              "description": "",
-              "id": "9V8bg4D63",
-              "legalBasis": [],
-              "name": "DoubleClick Ad"
-            },
-            "S1_9Vsuj-Q": {
-              "description": "",
-              "id": "S1_9Vsuj-Q",
-              "legalBasis": [],
-              "name": "Google Ads"
-            },
-            "LykAT-gy": {
-              "description": "",
-              "id": "LykAT-gy",
-              "legalBasis": [],
-              "name": "Conversion Linker"
-            },
-            "ko1w5PpFl": {
-              "description": "",
-              "id": "ko1w5PpFl",
-              "legalBasis": [],
-              "name": "Facebook Pixel"
-            },
-            "H1RKcVjuo-X": {
-              "description": "",
-              "id": "H1RKcVjuo-X",
-              "legalBasis": [],
-              "name": "Crazy Egg"
-            },
-            "J39GyuWQq": {
-              "description": "",
-              "id": "J39GyuWQq",
-              "legalBasis": [],
-              "name": "Amazon Web Services"
-            }
-          },
-          "base": {
-            "ariaLabels": {
-              "acceptAllButton": "Accepta-ho tot",
-              "app_collapse": "Sbalit",
-              "app_copyControllerId": "Kopírovat ID správce",
-              "app_expand": "Roztáhnout",
-              "app_languageSelector": "Vybrat jazyk",
-              "app_serviceInCategoryDetails": "Zobrazit detail služby",
-              "ccpaButton": "Souhlas s CCPA",
-              "ccpaMoreInformation": "Més Informació",
-              "closeButton": "Zavřít vrstvu",
-              "collapse": "Sbalit",
-              "cookiePolicyButton": "Otevřít adresa URL zásad používání souborů cookie",
-              "copyControllerId": "Kopírovat ID správce",
-              "denyAllButton": "Rebutja-ho tot",
-              "dsrButton": "Otevřít formulář žádosti subjektu údajů",
-              "expand": "Roztáhnout",
-              "fullscreenButton": "Spustit režim celé obrazovky",
-              "imprintButton": "Otevřít otisk",
-              "languageSelector": "Vybrat jazyk",
-              "privacyButton": "Otevřít",
-              "privacyPolicyButton": "Otevřít zásady ochrany osobních údajů",
-              "saveButton": "Uložit",
-              "serviceInCategoryDetails": "Zobrazit detail služby",
-              "servicesInCategory": "Seznam služby v této kategorii",
-              "tabButton": "Záložka",
-              "tv_collapse": "Sbalit",
-              "tv_copyControllerId": "Kopírovat ID správce",
-              "tv_expand": "Roztáhnout",
-              "tv_languageSelector": "Vybrat jazyk",
-              "tv_serviceInCategoryDetails": "Zobrazit detail služby",
-              "usercentricsCMPButtons": "Zápatí včetně tlačítek",
-              "usercentricsCMPContent": "Obsah",
-              "usercentricsCMPHeader": "Záhlaví včetně výběru jazyka a externích odkazů",
-              "usercentricsCMPUI": "Rozhraní platformy pro správu souhlasu",
-              "usercentricsCard": "Karta",
-              "usercentricsList": "Seznam",
-              "vendorConsentToggle": "Consentiment",
-              "vendorDetailedStorageInformation": "Informació detallada d'emmagatzematge",
-              "vendorLegIntToggle": "Interès legítim"
-            },
-            "cookieInformation": {
-              "anyDomain": "libovolná doména (např. cookie první strany)",
-              "cookieRefresh": "Obnovení souborů cookie",
-              "cookieStorage": "Ukládání souborů cookie",
-              "day": "den",
-              "days": "dnů",
-              "description": "Níže vidíte nejdelší možnou dobu uložení informací na zařízení, jak je nastavena při použití jakékoliv metody ukládání.",
-              "domain": "Doména",
-              "duration": "Trvání",
-              "error": "Litujeme, nemohli jsme načíst požadované informace.",
-              "hour": "hod",
-              "hours": "hod",
-              "identifier": "Identifikátor",
-              "loading": "Načítám informace o uchovávání",
-              "maximumAge": "Maximální doba uchovávání souborů cookie",
-              "minute": "min",
-              "minutes": "min",
-              "month": "měsíc",
-              "months": "měsíce",
-              "multipleDomains": "může existovat více subdomén",
-              "name": "Název",
-              "disclosureDescription": "Description",
-              "no": "ne",
-              "nonCookieStorage": "Uchovávání souborů jiných než cookie",
-              "disclosureOptOut": "Opt-out",
-              "purposes": "Purposes",
-              "specialPurposes": "Special Purposes",
-              "second": "sekunda",
-              "seconds": "s",
-              "session": "Relace",
-              "storedInformation": "Uložené informace",
-              "storedInformationDescription": "Tato služba používá různé způsoby ukládání informací na zařízení uživatele, jak je uvedeno níže.",
-              "title": "Informace o uchovávání",
-              "titleDetailed": "Podrobné informace o uchovávání",
-              "tryAgain": "Chcete akci opakovat?",
-              "type": "Typ",
-              "year": "rok",
-              "years": "roky",
-              "yes": "ano"
-            },
-            "links": {},
-            "poweredBy": {
-              "isEnabled": true,
-              "labels": {
-                "prefix": "Powered by",
-                "uc": "Usercentrics Consent Management",
-                "cb": "Usercentrics Cookiebot",
-                "partner": ""
-              },
-              "links": {
-                "uc": "https://usercentrics.com/consent-management-platform-powered-by-usercentrics/",
-                "partner": ""
-              }
-            },
-            "serviceDetail": {
-              "dataCollected": {
-                "description": "Tento seznam představuje všechny (osobní) údaje, které jsou shromažďovány touto službou nebo jejím prostřednictvím.",
-                "title": "Shromážděné údaje"
-              },
-              "dataDistribution": {
-                "processingLocationDescription": "Toto je primární místo, kde jsou shromážděné údaje zpracovávány. Pokud jsou údaje zpracovávány také v jiných zemích, budete o této skutečnosti informováni samostatně.",
-                "processingLocationTitle": "Místo zpracování",
-                "thirdPartyCountriesDescription": "Tato služba může předávat shromážděné osobní údaje do jiné země. Upozorňujeme, že tato služba může přenášet osobní údaje do země bez požadovaných standardů ochrany osobních údajů. Níže naleznete seznam zemí, do kterých jsou údaje přenášeny. Další informace o zárukách naleznete v zásadách ochrany osobních údajů poskytovatele nebo se můžete obrátit přímo na poskytovatele.",
-                "thirdPartyCountriesTitle": "Předávání do třetích zemí"
-              },
-              "dataProtectionOfficer": {
-                "description": "Níže naleznete e-mailovou adresu pověřence pro ochranu osobních údajů zpracovatelské společnosti.",
-                "title": "Pověřenec pro ochranu osobních údajů zpracovatelské společnosti"
-              },
-              "dataPurposes": {
-                "description": "Tento seznam představuje účely shromažďování a zpracování údajů.",
-                "title": "Účely údajů"
-              },
-              "dataRecipients": {
-                "description": "Následující obsahuje příjemce shromážděných údajů.",
-                "title": "Příjemci údajů"
-              },
-              "descriptionTitle": "Popis služby",
-              "history": {
-                "description": null,
-                "title": "Historie"
-              },
-              "legalBasis": {
-                "description": "Níže je popsán požadovaný právní základ pro zpracování údajů.",
-                "title": "Právní základ"
-              },
-              "retentionPeriod": {
-                "description": "Doba uchovávání je čas, po který jsou shromáždě údaje uloženy pro účely zpracování. Jakmile již údaje nebudou pro uvedené účely zpracování zapotřebí, musí být vymazány.",
-                "title": "Doba uchovávání"
-              },
-              "technologiesUsed": {
-                "description": "Tento seznam představuje všechny technologie, které tato služba používá ke shromažďování údajů.",
-                "title": "Použité technologie"
-              },
-              "urls": {
-                "cookiePolicyTitle": "Klikněte sem a přečtěte si zásady souborů cookie zpracovatele údajů",
-                "optOutTitle": "Klikněte sem pro odhlášení od tohoto zpracovatele na všech doménách",
-                "privacyPolicyTitle": "Klikněte sem a přečtěte si zásady ochrany osobních údajů zpracovatele údajů"
-              }
-            },
-            "back": "Zpět",
-            "consentGiven": "ano",
-            "consentNotGiven": "ne",
-            "consentType": "Typ souhlasu",
-            "controllerId": "ID pro vyžádání údajů o souhlasu",
-            "copied": "zkopírováno",
-            "copy": "kopírovat",
-            "date": "Datum",
-            "decision": "Rozhodnutí",
-            "details": "Podrobnosti",
-            "explicit": "Explicitní",
-            "gpcSignalHonored": "Nastavení GPC je respektováno",
-            "implicit": "Implicitní",
-            "implicitNo": "Ne (výchozí)",
-            "implicitYes": "Ano (výchozí)",
-            "privacyButton": "Nastavení ochrany osobních údajů",
-            "showLess": "Méně informací",
-            "showMore": "Více informací",
-            "subservice": "Dílčí služba",
-            "subservices": "Dílčí služby",
-            "subservicesDescription": "Níže naleznete všechny služby podřízené této službě. Aktuální stav souhlasu této služby se vztahuje na na všechny dílčí služby.",
-            "accepted": "ano",
-            "anyDomain": "libovolná doména (např. cookie první strany)",
-            "btnBannerReadMore": "Více informací",
-            "cookiePolicyInfo": "Klikněte sem a přečtěte si zásady souborů cookie zpracovatele údajů",
-            "cookiePolicyLinkText": "Zásady používání souborů cookie",
-            "cookiePolicyUrl": "",
-            "dataCollectedInfo": "Tento seznam představuje všechny (osobní) údaje, které jsou shromažďovány touto službou nebo jejím prostřednictvím.",
-            "dataCollectedList": "Shromážděné údaje",
-            "dataProtectionOfficer": "Pověřenec pro ochranu osobních údajů zpracovatelské společnosti",
-            "dataProtectionOfficerInfo": "Níže naleznete e-mailovou adresu pověřence pro ochranu osobních údajů zpracovatelské společnosti.",
-            "dataPurposes": "Účely údajů",
-            "dataPurposesInfo": "Tento seznam představuje účely shromažďování a zpracování údajů.",
-            "dataRecipientsList": "Příjemci údajů",
-            "dataRecipientsListInfo": "Následující obsahuje příjemce shromážděných údajů.",
-            "day": "den",
-            "days": "dnů",
-            "denied": "ne",
-            "descriptionOfService": "Popis služby",
-            "detailedStorageInformation": "Podrobné informace o uchovávání",
-            "domain": "Doména",
-            "duration": "Trvání",
-            "history": "Historie",
-            "hour": "hod",
-            "hours": "hod",
-            "identifier": "Identifikátor",
-            "imprintLinkText": "Právní upozornění",
-            "imprintUrl": "",
-            "informationLoadingNotPossible": "Litujeme, nemohli jsme načíst požadované informace.",
-            "legalBasisInfo": "Níže je popsán požadovaný právní základ pro zpracování údajů.",
-            "legalBasisList": "Právní základ",
-            "loadingStorageInformation": "Načítám informace o uchovávání",
-            "locationOfProcessing": "Místo zpracování",
-            "locationofProcessingInfo": "Toto je primární místo, kde jsou shromážděné údaje zpracovávány. Pokud jsou údaje zpracovávány také v jiných zemích, budete o této skutečnosti informováni samostatně.",
-            "maximumAgeCookieStorage": "Maximální doba uchovávání souborů cookie",
-            "minute": "min",
-            "minutes": "min",
-            "month": "měsíc",
-            "months": "měsíce",
-            "multipleDomains": "může existovat více subdomén",
-            "name": "Název",
-            "no": "ne",
-            "noImplicit": "Ne (výchozí)",
-            "nonCookieStorage": "Uchovávání souborů jiných než cookie",
-            "optOut": "Klikněte sem pro odhlášení od tohoto zpracovatele na všech doménách",
-            "policyOf": "Klikněte sem a přečtěte si zásady ochrany osobních údajů zpracovatele údajů",
-            "processingCompany": "Zpracovatelská společnost",
-            "privacyPolicyLinkText": "Zásady ochrany osobních údajů",
-            "privacyPolicyUrl": "",
-            "readLess": "Méně informací",
-            "retentionPeriod": "Doba uchovávání",
-            "retentionPeriodInfo": "Doba uchovávání je čas, po který jsou shromáždě údaje uloženy pro účely zpracování. Jakmile již údaje nebudou pro uvedené účely zpracování zapotřebí, musí být vymazány.",
-            "second": "sekunda",
-            "seconds": "s",
-            "session": "Relace",
-            "storageInformation": "Informace o uchovávání",
-            "storageInformationDescription": "Níže vidíte nejdelší možnou dobu uložení informací na zařízení, jak je nastavena při použití jakékoliv metody ukládání.",
-            "storedInformation": "Uložené informace",
-            "storedInformationDescription": "Tato služba používá různé způsoby ukládání informací na zařízení uživatele, jak je uvedeno níže.",
-            "tabs": {
-              "categories": "Kategorie",
-              "services": "Služby",
-              "about": "O",
-              "details": "Podrobnosti",
-              "consent": "Souhlas"
-            },
-            "technologiesUsed": "Použité technologie",
-            "technologiesUsedInfo": "Tento seznam představuje všechny technologie, které tato služba používá ke shromažďování údajů.",
-            "transferToThirdCountries": "Předávání do třetích zemí",
-            "transferToThirdCountriesInfo": "Tato služba může předávat shromážděné osobní údaje do jiné země. Upozorňujeme, že tato služba může přenášet osobní údaje do země bez požadovaných standardů ochrany osobních údajů. Níže naleznete seznam zemí, do kterých jsou údaje přenášeny. Další informace o zárukách naleznete v zásadách ochrany osobních údajů poskytovatele nebo se můžete obrátit přímo na poskytovatele.",
-            "tryAgain": "Chcete akci opakovat?",
-            "type": "Typ",
-            "year": "rok",
-            "years": "roky",
-            "yes": "ano",
-            "yesImplicit": "Ano (výchozí)",
-            "ageVerificationTitle": "Musíme ověřit váš věk",
-            "ageVerificationDescription": "Pro přístup k obsahu tohoto webu musíte splňovat požadavek na minimální věk.",
-            "ageVerificationYes": "Je mi 18 nebo více let",
-            "ageVerificationNo": "Je mi méně než 18 let",
-            "dataTransferFilter": {
-              "all": "Vše",
-              "thirdCountry": "Předávání do třetích zemí"
-            },
-            "crossDomainConsent": {
-              "title": "Souhlas napříč doménami",
-              "appliesTo": "Váš souhlas se vztahuje na následující domény:",
-              "listOfDomains": "Seznam domén, na které se váš souhlas vztahuje:"
-            },
-            "dsr": "Neprodávejte ani nesdílejte mé osobní údaje",
-            "unsupportedBrowserMessage": "Aby tento banner fungoval správně, je nutné aktualizovat váš prohlížeč na aktuální verzi.",
-            "dsrFormLinkPrefix": "Můžete",
-            "dsrFormLink": "spravovat své údaje v tomto formuláři."
-          },
-          "gdpr": {
-            "continueWithoutAccept": "Pokračujte bez přijetí",
-            "addVendorCount": false,
-            "dutchThirdPartyText": "Spolupracujeme s třetími stranami (celkem %THIRD_PARTY_COUNT%), které mohou přijímat a°zpracovávat vaše údaje.",
-            "copMandatoryBadgeLabel": "Mandatory",
-            "exemptedBadgeLabel": "Vyňato",
-            "exemptedServicesHeading": "Povolit vyňaté služby",
-            "exemptedServicesLabel": "%EXEMPTED_SERVICE_COUNT% služby momentálně označené jako vyňaté",
-            "exemptedServicesOptOutAllLabel": "Odmítnout všechny vyňaté",
-            "exemptedServicesOptInAllLabel": "Povolit všechny vyňaté"
-          },
-          "firstLayer": {
-            "privacy": {
-              "title": "Nastavení ochrany osobních údajů",
-              "description": "Tento web využívá sledovací technologie webových stránek třetích stran k poskytování a neustálému zlepšování našich služeb, stejně jako k zobrazování reklam na základě zájmů uživatelů. Souhlasím a svůj souhlas mohu kdykoliv odvolat nebo změnit s účinkem do budoucna.",
-              "about": "Cookies jsou malé textové soubory, které mohou být používány webovými stránkami, aby učinily uživatelský zážitek více efektivní.<br/><br/>\nZákon uvádí, že můžeme ukládat cookies na vašem zařízení, pokud jsou nezbytně nutné pro provoz této stránky. Pro všechny ostatní typy cookies potřebujeme vaše povolení.\n\nTato stránka používá různé typy cookies. Některé cookies jsou umístěny službami třetích stran, které se objevují na našich stránkách."
-            },
-            "buttons": {
-              "accept": "Přijmout vše",
-              "deny": "Zamítnout",
-              "more": "Další informace",
-              "save": "Uložit nastavení"
-            }
-          },
-          "secondLayer": {
-            "privacy": {
-              "title": "Nastavení ochrany osobních údajů",
-              "description": "Cookies jsou malé textové soubory, které mohou být používány webovými stránkami, aby učinily uživatelský zážitek více efektivní. Zákon uvádí, že můžeme ukládat cookies na vašem zařízení, pokud jsou nezbytně nutné pro provoz této stránky. Pro všechny ostatní typy cookies potřebujeme vaše povolení. Tato stránka používá různé typy cookies. Některé cookies jsou umístěny službami třetích stran, které se objevují na našich stránkách."
-            },
-            "buttons": {
-              "accept": "Přijmout vše",
-              "deny": "Zamítnout",
-              "save": "Uložit nastavení"
-            }
           }
         }
       }
