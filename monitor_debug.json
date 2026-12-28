@@ -2,12 +2,6 @@
   "captured_json_response_count": 16,
   "captured_responses": [
     {
-      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-      "status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "payload": {}
-    },
-    {
       "url": "https://www.cinemacity.cz/system/routes",
       "status": 200,
       "content_type": "application/json;charset=utf-8",
@@ -1068,6 +1062,12 @@
           }
         }
       }
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "payload": {}
     },
     {
       "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
@@ -3889,8 +3889,8 @@
             "concert-film",
             "3d",
             "music",
-            "romantic-comedy",
             "sci-fi",
+            "romantic-comedy",
             "fairytale",
             "melodrama",
             "action",
@@ -5091,7 +5091,6 @@
       "payload": {
         "body": {
           "dates": [
-            "2026-12-28",
             "2026-12-29",
             "2026-12-30",
             "2026-12-31",
@@ -5101,6 +5100,10 @@
             "2027-01-04",
             "2027-01-05",
             "2027-01-06",
+            "2027-01-07",
+            "2027-01-08",
+            "2027-01-09",
+            "2027-01-10",
             "2027-01-12",
             "2027-01-28",
             "2027-01-29",
@@ -5117,7 +5120,7 @@
       }
     },
     {
-      "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1052/at-date/2026-12-28?attr=&lang=cs_CZ",
+      "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1052/at-date/2026-12-29?attr=&lang=cs_CZ",
       "status": 200,
       "content_type": "application/json;charset=utf-8",
       "payload": {
@@ -5150,6 +5153,38 @@
                 "comedy",
                 "dubbed",
                 "dubbed-lang-cs",
+                "suitable-for-all"
+              ]
+            },
+            {
+              "id": "8270s2r",
+              "name": "Asterix a Obelix: Království Núbie",
+              "length": 86,
+              "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/8270S2R.jpg",
+              "videoLink": "https://www.youtube.com/watch?v=ha0rNxdueJc",
+              "link": "https://www.cinemacity.cz/films/asterix-a-obelix-kralovstvi-nubie/8270s2r",
+              "weight": 0,
+              "releaseYear": "2026",
+              "releaseDate": "2026-12-03T00:00:00",
+              "languages": {
+                "original": [
+                  "fr"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "attributeIds": [
+                "2d",
+                "action",
+                "adventure",
+                "animation",
+                "comedy",
+                "dubbed",
+                "dubbed-lang-cs",
+                "family",
                 "suitable-for-all"
               ]
             },
@@ -5256,6 +5291,38 @@
               ]
             },
             {
+              "id": "8297s2r",
+              "name": "Hexe: Magický svět",
+              "length": 110,
+              "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/8297S2R.jpg",
+              "videoLink": "https://www.youtube.com/watch?v=t6wFhSIJiyE",
+              "link": "https://www.cinemacity.cz/films/hexe-magicky-svet/8297s2r",
+              "weight": 0,
+              "releaseYear": "2026",
+              "releaseDate": "2026-11-26T00:00:00",
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "attributeIds": [
+                "2d",
+                "adventure",
+                "animation",
+                "comedy",
+                "dubbed",
+                "dubbed-lang-cs",
+                "family",
+                "fantasy",
+                "suitable-for-all"
+              ]
+            },
+            {
               "id": "7803s2r",
               "name": "Hunger Games: Úsvit sklizně",
               "length": 159,
@@ -5321,108 +5388,44 @@
                 "subbed",
                 "suitable-for-all"
               ]
+            },
+            {
+              "id": "1093s3sx1",
+              "name": "Santova kouzelná dílna",
+              "length": 73,
+              "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/1093S3SX1.jpg",
+              "videoLink": null,
+              "link": "https://www.cinemacity.cz/films/santova-kouzelna-dilna/1093s3sx1",
+              "weight": 0,
+              "releaseYear": "2026",
+              "releaseDate": "2026-11-05T00:00:00",
+              "languages": {
+                "original": [
+                  "no"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "attributeIds": [
+                "2d",
+                "animation",
+                "dubbed",
+                "dubbed-lang-cs",
+                "family",
+                "suitable-for-all"
+              ]
             }
           ],
           "events": [
             {
-              "id": "304083",
-              "filmId": "7879s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T12:10:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "dubbed",
-                "dubbed-lang-cs",
-                "sci-fi"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304083?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304083",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304083?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304083?lang=cs",
-              "presentationCode": "304083",
-              "soldOut": false,
-              "availabilityRatio": 0.9336,
-              "auditorium": "Sál 06",
-              "auditoriumTinyName": "6"
-            },
-            {
-              "id": "304190",
+              "id": "299187",
               "filmId": "8105s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T12:10:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "drama",
-                "dubbed",
-                "dubbed-lang-cs",
-                "sci-fi"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304190?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304190",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304190?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304190?lang=cs",
-              "presentationCode": "304190",
-              "soldOut": false,
-              "availabilityRatio": 0.9655,
-              "auditorium": "Sál 02",
-              "auditoriumTinyName": "2"
-            },
-            {
-              "id": "299189",
-              "filmId": "8105s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T12:20:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T09:00:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -5444,80 +5447,124 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/299189?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/299187?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/299189",
+                  "url": "https://tickets.cinemacity.cz/api/order/299187",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/299189?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/299187?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299189?lang=cs",
-              "presentationCode": "299189",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299187?lang=cs",
+              "presentationCode": "299187",
               "soldOut": false,
-              "availabilityRatio": 0.1636,
+              "availabilityRatio": 0.2675,
               "auditorium": "IMAX VOLVO",
               "auditoriumTinyName": "IMAX"
             },
             {
-              "id": "304161",
-              "filmId": "2366s3sx1",
+              "id": "304081",
+              "filmId": "7879s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T12:20:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T09:00:00",
               "attributeIds": [
+                "12-plus",
                 "2d",
                 "action",
                 "adventure",
-                "comedy",
-                "fantasy",
-                "first-subbed-lang-cs",
-                "subbed",
-                "suitable-for-all"
+                "dubbed",
+                "dubbed-lang-cs",
+                "sci-fi"
               ],
               "languages": {
                 "original": [
                   "en"
                 ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
+                "dubbed": [
                   "cs"
-                ]
+                ],
+                "voiceover": [],
+                "subtitles": []
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304161?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304081?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304161",
+                  "url": "https://tickets.cinemacity.cz/api/order/304081",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304161?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304081?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304161?lang=cs",
-              "presentationCode": "304161",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304081?lang=cs",
+              "presentationCode": "304081",
               "soldOut": false,
-              "availabilityRatio": 0.9931,
-              "auditorium": "Sál 04",
-              "auditoriumTinyName": "4"
+              "availabilityRatio": 0.9956,
+              "auditorium": "Sál 06",
+              "auditoriumTinyName": "6"
             },
             {
-              "id": "304101",
+              "id": "304108",
+              "filmId": "1093s3sx1",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T09:00:00",
+              "attributeIds": [
+                "2d",
+                "animation",
+                "dubbed",
+                "dubbed-lang-cs",
+                "family",
+                "suitable-for-all"
+              ],
+              "languages": {
+                "original": [
+                  "no"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304108?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304108",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304108?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304108?lang=cs",
+              "presentationCode": "304108",
+              "soldOut": false,
+              "availabilityRatio": 1.0,
+              "auditorium": "Sál 08",
+              "auditoriumTinyName": "8"
+            },
+            {
+              "id": "304105",
               "filmId": "3457d3x1",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T12:30:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T09:20:00",
               "attributeIds": [
                 "2d",
                 "adventure",
@@ -5537,33 +5584,129 @@
                 "voiceover": [],
                 "subtitles": []
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304101?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304105?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304101",
+                  "url": "https://tickets.cinemacity.cz/api/order/304105",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304101?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304105?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304101?lang=cs",
-              "presentationCode": "304101",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304105?lang=cs",
+              "presentationCode": "304105",
               "soldOut": false,
-              "availabilityRatio": 0.9806,
-              "auditorium": "Sál 07",
-              "auditoriumTinyName": "7"
+              "availabilityRatio": 1.0,
+              "auditorium": "Sál 05",
+              "auditoriumTinyName": "5"
             },
             {
-              "id": "304134",
+              "id": "304144",
+              "filmId": "8270s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T09:40:00",
+              "attributeIds": [
+                "2d",
+                "action",
+                "adventure",
+                "animation",
+                "comedy",
+                "dubbed",
+                "dubbed-lang-cs",
+                "family",
+                "suitable-for-all"
+              ],
+              "languages": {
+                "original": [
+                  "fr"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304144?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304144",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304144?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304144?lang=cs",
+              "presentationCode": "304144",
+              "soldOut": false,
+              "availabilityRatio": 1.0,
+              "auditorium": "Sál 03",
+              "auditoriumTinyName": "3"
+            },
+            {
+              "id": "304183",
+              "filmId": "8297s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T09:50:00",
+              "attributeIds": [
+                "2d",
+                "adventure",
+                "animation",
+                "comedy",
+                "dubbed",
+                "dubbed-lang-cs",
+                "family",
+                "fantasy",
+                "suitable-for-all"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304183?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304183",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304183?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304183?lang=cs",
+              "presentationCode": "304183",
+              "soldOut": false,
+              "availabilityRatio": 1.0,
+              "auditorium": "Sál 02",
+              "auditoriumTinyName": "2"
+            },
+            {
+              "id": "304132",
               "filmId": "8105s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T13:20:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T10:10:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -5584,126 +5727,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304134?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304132?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304134",
+                  "url": "https://tickets.cinemacity.cz/api/order/304132",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304134?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304132?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304134?lang=cs",
-              "presentationCode": "304134",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304132?lang=cs",
+              "presentationCode": "304132",
               "soldOut": false,
-              "availabilityRatio": 0.9658,
+              "availabilityRatio": 0.9863,
               "auditorium": "Sál 01",
               "auditoriumTinyName": "1"
             },
             {
-              "id": "304122",
-              "filmId": "7803s2r",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T13:40:00",
-              "attributeIds": [
-                "12-plus",
-                "2d",
-                "action",
-                "adventure",
-                "first-subbed-lang-cs",
-                "sci-fi",
-                "subbed"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [],
-                "voiceover": [],
-                "subtitles": [
-                  "cs"
-                ]
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304122?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304122",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304122?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304122?lang=cs",
-              "presentationCode": "304122",
-              "soldOut": false,
-              "availabilityRatio": 0.7231,
-              "auditorium": "Sál 03",
-              "auditoriumTinyName": "3"
-            },
-            {
-              "id": "304113",
-              "filmId": "2366s3sx1",
-              "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T13:50:00",
-              "attributeIds": [
-                "2d",
-                "action",
-                "adventure",
-                "comedy",
-                "dubbed",
-                "dubbed-lang-cs",
-                "fantasy",
-                "suitable-for-all"
-              ],
-              "languages": {
-                "original": [
-                  "en"
-                ],
-                "dubbed": [
-                  "cs"
-                ],
-                "voiceover": [],
-                "subtitles": []
-              },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304113?lang=cs",
-              "compositeBookingLink": {
-                "type": "PG",
-                "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304113",
-                  "params": {
-                    "lang": "cs-CZ"
-                  }
-                },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304113?lang=cs",
-                "blockOnlineSales": false,
-                "blockOnlineSalesUntil": null,
-                "serviceUrl": "https://www.cinemacity.cz/booking"
-              },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304113?lang=cs",
-              "presentationCode": "304113",
-              "soldOut": false,
-              "availabilityRatio": 0.9074,
-              "auditorium": "Sál 08",
-              "auditoriumTinyName": "8"
-            },
-            {
-              "id": "304071",
+              "id": "304099",
               "filmId": "3457d3x1",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T14:40:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T10:20:00",
               "attributeIds": [
                 "2d",
                 "adventure",
@@ -5723,33 +5773,81 @@
                 "voiceover": [],
                 "subtitles": []
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304071?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304099?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304071",
+                  "url": "https://tickets.cinemacity.cz/api/order/304099",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304071?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304099?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304071?lang=cs",
-              "presentationCode": "304071",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304099?lang=cs",
+              "presentationCode": "304099",
               "soldOut": false,
-              "availabilityRatio": 0.9484,
+              "availabilityRatio": 1.0,
               "auditorium": "Sál 07",
               "auditoriumTinyName": "7"
             },
             {
-              "id": "304149",
+              "id": "304159",
+              "filmId": "8270s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T10:20:00",
+              "attributeIds": [
+                "2d",
+                "action",
+                "adventure",
+                "animation",
+                "comedy",
+                "dubbed",
+                "dubbed-lang-cs",
+                "family",
+                "suitable-for-all"
+              ],
+              "languages": {
+                "original": [
+                  "fr"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304159?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304159",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304159?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304159?lang=cs",
+              "presentationCode": "304159",
+              "soldOut": false,
+              "availabilityRatio": 1.0,
+              "auditorium": "Sál 04",
+              "auditoriumTinyName": "4"
+            },
+            {
+              "id": "304111",
               "filmId": "7879s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T14:40:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T10:45:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -5769,33 +5867,268 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304149?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304111?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304149",
+                  "url": "https://tickets.cinemacity.cz/api/order/304111",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304149?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304111?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304149?lang=cs",
-              "presentationCode": "304149",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304111?lang=cs",
+              "presentationCode": "304111",
               "soldOut": false,
-              "availabilityRatio": 0.9777,
+              "availabilityRatio": 0.9568,
+              "auditorium": "Sál 08",
+              "auditoriumTinyName": "8"
+            },
+            {
+              "id": "304171",
+              "filmId": "7879s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T11:30:00",
+              "attributeIds": [
+                "12-plus",
+                "2d",
+                "action",
+                "adventure",
+                "first-subbed-lang-cs",
+                "sci-fi",
+                "subbed"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [],
+                "voiceover": [],
+                "subtitles": [
+                  "cs"
+                ]
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304171?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304171",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304171?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304171?lang=cs",
+              "presentationCode": "304171",
+              "soldOut": false,
+              "availabilityRatio": 0.9888,
               "auditorium": "Sál 05",
               "auditoriumTinyName": "5"
             },
             {
-              "id": "304818",
+              "id": "304147",
+              "filmId": "8270s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T11:40:00",
+              "attributeIds": [
+                "2d",
+                "action",
+                "adventure",
+                "animation",
+                "comedy",
+                "dubbed",
+                "dubbed-lang-cs",
+                "family",
+                "suitable-for-all"
+              ],
+              "languages": {
+                "original": [
+                  "fr"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304147?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304147",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304147?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304147?lang=cs",
+              "presentationCode": "304147",
+              "soldOut": false,
+              "availabilityRatio": 1.0,
+              "auditorium": "Sál 03",
+              "auditoriumTinyName": "3"
+            },
+            {
+              "id": "304084",
+              "filmId": "7879s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T12:10:00",
+              "attributeIds": [
+                "12-plus",
+                "2d",
+                "action",
+                "adventure",
+                "dubbed",
+                "dubbed-lang-cs",
+                "sci-fi"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304084?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304084",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304084?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304084?lang=cs",
+              "presentationCode": "304084",
+              "soldOut": false,
+              "availabilityRatio": 0.9558,
+              "auditorium": "Sál 06",
+              "auditoriumTinyName": "6"
+            },
+            {
+              "id": "304179",
+              "filmId": "8105s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T12:10:00",
+              "attributeIds": [
+                "12-plus",
+                "2d",
+                "action",
+                "adventure",
+                "drama",
+                "dubbed",
+                "dubbed-lang-cs",
+                "sci-fi"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304179?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304179",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304179?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304179?lang=cs",
+              "presentationCode": "304179",
+              "soldOut": false,
+              "availabilityRatio": 0.9724,
+              "auditorium": "Sál 02",
+              "auditoriumTinyName": "2"
+            },
+            {
+              "id": "299190",
+              "filmId": "8105s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T12:20:00",
+              "attributeIds": [
+                "12-plus",
+                "2d",
+                "70-mm",
+                "action",
+                "adventure",
+                "drama",
+                "first-subbed-lang-cs",
+                "sci-fi",
+                "subbed"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [],
+                "voiceover": [],
+                "subtitles": [
+                  "cs"
+                ]
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/299190?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/299190",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/299190?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299190?lang=cs",
+              "presentationCode": "299190",
+              "soldOut": false,
+              "availabilityRatio": 0.1818,
+              "auditorium": "IMAX VOLVO",
+              "auditoriumTinyName": "IMAX"
+            },
+            {
+              "id": "304162",
               "filmId": "2366s3sx1",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T15:00:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T12:20:00",
               "attributeIds": [
                 "2d",
                 "action",
@@ -5816,33 +6149,358 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304818?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304162?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304818",
+                  "url": "https://tickets.cinemacity.cz/api/order/304162",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304818?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304162?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304818?lang=cs",
-              "presentationCode": "304818",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304162?lang=cs",
+              "presentationCode": "304162",
+              "soldOut": false,
+              "availabilityRatio": 0.9826,
+              "auditorium": "Sál 04",
+              "auditoriumTinyName": "4"
+            },
+            {
+              "id": "304102",
+              "filmId": "3457d3x1",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T12:30:00",
+              "attributeIds": [
+                "2d",
+                "adventure",
+                "animation",
+                "comedy",
+                "dubbed",
+                "dubbed-lang-cs",
+                "suitable-for-all"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304102?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304102",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304102?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304102?lang=cs",
+              "presentationCode": "304102",
+              "soldOut": false,
+              "availabilityRatio": 1.0,
+              "auditorium": "Sál 07",
+              "auditoriumTinyName": "7"
+            },
+            {
+              "id": "304135",
+              "filmId": "8105s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T13:20:00",
+              "attributeIds": [
+                "12-plus",
+                "2d",
+                "action",
+                "adventure",
+                "drama",
+                "first-subbed-lang-cs",
+                "sci-fi",
+                "subbed"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [],
+                "voiceover": [],
+                "subtitles": [
+                  "cs"
+                ]
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304135?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304135",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304135?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304135?lang=cs",
+              "presentationCode": "304135",
+              "soldOut": false,
+              "availabilityRatio": 0.9418,
+              "auditorium": "Sál 01",
+              "auditoriumTinyName": "1"
+            },
+            {
+              "id": "304123",
+              "filmId": "7803s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T13:40:00",
+              "attributeIds": [
+                "12-plus",
+                "2d",
+                "action",
+                "adventure",
+                "first-subbed-lang-cs",
+                "sci-fi",
+                "subbed"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [],
+                "voiceover": [],
+                "subtitles": [
+                  "cs"
+                ]
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304123?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304123",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304123?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304123?lang=cs",
+              "presentationCode": "304123",
+              "soldOut": false,
+              "availabilityRatio": 0.7615,
+              "auditorium": "Sál 03",
+              "auditoriumTinyName": "3"
+            },
+            {
+              "id": "304114",
+              "filmId": "2366s3sx1",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T13:50:00",
+              "attributeIds": [
+                "2d",
+                "action",
+                "adventure",
+                "comedy",
+                "dubbed",
+                "dubbed-lang-cs",
+                "fantasy",
+                "suitable-for-all"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304114?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304114",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304114?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304114?lang=cs",
+              "presentationCode": "304114",
+              "soldOut": false,
+              "availabilityRatio": 0.9321,
+              "auditorium": "Sál 08",
+              "auditoriumTinyName": "8"
+            },
+            {
+              "id": "304072",
+              "filmId": "3457d3x1",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T14:40:00",
+              "attributeIds": [
+                "2d",
+                "adventure",
+                "animation",
+                "comedy",
+                "dubbed",
+                "dubbed-lang-cs",
+                "suitable-for-all"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [
+                  "cs"
+                ],
+                "voiceover": [],
+                "subtitles": []
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304072?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304072",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304072?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304072?lang=cs",
+              "presentationCode": "304072",
+              "soldOut": false,
+              "availabilityRatio": 0.9871,
+              "auditorium": "Sál 07",
+              "auditoriumTinyName": "7"
+            },
+            {
+              "id": "304150",
+              "filmId": "7879s2r",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T14:40:00",
+              "attributeIds": [
+                "12-plus",
+                "2d",
+                "action",
+                "adventure",
+                "first-subbed-lang-cs",
+                "sci-fi",
+                "subbed"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [],
+                "voiceover": [],
+                "subtitles": [
+                  "cs"
+                ]
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304150?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304150",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304150?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304150?lang=cs",
+              "presentationCode": "304150",
+              "soldOut": false,
+              "availabilityRatio": 0.9944,
+              "auditorium": "Sál 05",
+              "auditoriumTinyName": "5"
+            },
+            {
+              "id": "304819",
+              "filmId": "2366s3sx1",
+              "cinemaId": "1052",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T15:00:00",
+              "attributeIds": [
+                "2d",
+                "action",
+                "adventure",
+                "comedy",
+                "fantasy",
+                "first-subbed-lang-cs",
+                "subbed",
+                "suitable-for-all"
+              ],
+              "languages": {
+                "original": [
+                  "en"
+                ],
+                "dubbed": [],
+                "voiceover": [],
+                "subtitles": [
+                  "cs"
+                ]
+              },
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304819?lang=cs",
+              "compositeBookingLink": {
+                "type": "PG",
+                "bookingUrl": {
+                  "url": "https://tickets.cinemacity.cz/api/order/304819",
+                  "params": {
+                    "lang": "cs-CZ"
+                  }
+                },
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304819?lang=cs",
+                "blockOnlineSales": false,
+                "blockOnlineSalesUntil": null,
+                "serviceUrl": "https://www.cinemacity.cz/booking"
+              },
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304819?lang=cs",
+              "presentationCode": "304819",
               "soldOut": false,
               "availabilityRatio": 1.0,
               "auditorium": "Sál 04",
               "auditoriumTinyName": "4"
             },
             {
-              "id": "304068",
+              "id": "304069",
               "filmId": "7879s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T15:20:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T15:20:00",
               "attributeIds": [
                 "12-plus",
                 "3d",
@@ -5862,33 +6520,33 @@
                 "voiceover": [],
                 "subtitles": []
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304068?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304069?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304068",
+                  "url": "https://tickets.cinemacity.cz/api/order/304069",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304068?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304069?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304068?lang=cs",
-              "presentationCode": "304068",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304069?lang=cs",
+              "presentationCode": "304069",
               "soldOut": false,
-              "availabilityRatio": 0.9469,
+              "availabilityRatio": 0.9912,
               "auditorium": "Sál 06",
               "auditoriumTinyName": "6"
             },
             {
-              "id": "304192",
+              "id": "304181",
               "filmId": "8105s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T15:20:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T15:20:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -5909,33 +6567,33 @@
                 "voiceover": [],
                 "subtitles": []
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304192?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304181?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304192",
+                  "url": "https://tickets.cinemacity.cz/api/order/304181",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304192?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304181?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304192?lang=cs",
-              "presentationCode": "304192",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304181?lang=cs",
+              "presentationCode": "304181",
               "soldOut": false,
-              "availabilityRatio": 0.9793,
+              "availabilityRatio": 0.931,
               "auditorium": "Sál 02",
               "auditoriumTinyName": "2"
             },
             {
-              "id": "299192",
+              "id": "299193",
               "filmId": "8105s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T15:40:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T15:40:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -5957,33 +6615,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/299192?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/299193?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/299192",
+                  "url": "https://tickets.cinemacity.cz/api/order/299193",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/299192?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/299193?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299192?lang=cs",
-              "presentationCode": "299192",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299193?lang=cs",
+              "presentationCode": "299193",
               "soldOut": false,
-              "availabilityRatio": 0.1688,
+              "availabilityRatio": 0.1558,
               "auditorium": "IMAX VOLVO",
               "auditoriumTinyName": "IMAX"
             },
             {
-              "id": "304128",
+              "id": "304129",
               "filmId": "2366s3sx1",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T16:30:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T16:30:00",
               "attributeIds": [
                 "2d",
                 "action",
@@ -6004,33 +6662,33 @@
                 "voiceover": [],
                 "subtitles": []
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304128?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304129?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304128",
+                  "url": "https://tickets.cinemacity.cz/api/order/304129",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304128?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304129?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304128?lang=cs",
-              "presentationCode": "304128",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304129?lang=cs",
+              "presentationCode": "304129",
               "soldOut": false,
-              "availabilityRatio": 0.9383,
+              "availabilityRatio": 0.9753,
               "auditorium": "Sál 08",
               "auditoriumTinyName": "8"
             },
             {
-              "id": "304137",
+              "id": "304138",
               "filmId": "8105s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T16:30:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T16:30:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6051,33 +6709,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304137?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304138?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304137",
+                  "url": "https://tickets.cinemacity.cz/api/order/304138",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304137?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304138?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304137?lang=cs",
-              "presentationCode": "304137",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304138?lang=cs",
+              "presentationCode": "304138",
               "soldOut": false,
-              "availabilityRatio": 0.9349,
+              "availabilityRatio": 0.8425,
               "auditorium": "Sál 01",
               "auditoriumTinyName": "1"
             },
             {
-              "id": "304092",
+              "id": "304093",
               "filmId": "7879s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T16:50:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T16:50:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6097,33 +6755,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304092?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304093?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304092",
+                  "url": "https://tickets.cinemacity.cz/api/order/304093",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304092?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304093?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304092?lang=cs",
-              "presentationCode": "304092",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304093?lang=cs",
+              "presentationCode": "304093",
               "soldOut": false,
-              "availabilityRatio": 0.9226,
+              "availabilityRatio": 0.929,
               "auditorium": "Sál 07",
               "auditoriumTinyName": "7"
             },
             {
-              "id": "304152",
+              "id": "304153",
               "filmId": "8344s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T16:50:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T16:50:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6142,33 +6800,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304152?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304153?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304152",
+                  "url": "https://tickets.cinemacity.cz/api/order/304153",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304152?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304153?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304152?lang=cs",
-              "presentationCode": "304152",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304153?lang=cs",
+              "presentationCode": "304153",
               "soldOut": false,
-              "availabilityRatio": 0.8538,
+              "availabilityRatio": 0.9769,
               "auditorium": "Sál 03",
               "auditoriumTinyName": "3"
             },
             {
-              "id": "304167",
+              "id": "304168",
               "filmId": "2366s3sx1",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T17:40:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T17:40:00",
               "attributeIds": [
                 "2d",
                 "action",
@@ -6189,33 +6847,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304167?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304168?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304167",
+                  "url": "https://tickets.cinemacity.cz/api/order/304168",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304167?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304168?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304167?lang=cs",
-              "presentationCode": "304167",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304168?lang=cs",
+              "presentationCode": "304168",
               "soldOut": false,
-              "availabilityRatio": 0.9896,
+              "availabilityRatio": 0.9826,
               "auditorium": "Sál 04",
               "auditoriumTinyName": "4"
             },
             {
-              "id": "304074",
+              "id": "304075",
               "filmId": "7879s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T17:50:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T17:50:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6235,33 +6893,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304074?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304075?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304074",
+                  "url": "https://tickets.cinemacity.cz/api/order/304075",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304074?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304075?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304074?lang=cs",
-              "presentationCode": "304074",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304075?lang=cs",
+              "presentationCode": "304075",
               "soldOut": false,
-              "availabilityRatio": 0.9888,
+              "availabilityRatio": 0.9274,
               "auditorium": "Sál 05",
               "auditoriumTinyName": "5"
             },
             {
-              "id": "304086",
+              "id": "304087",
               "filmId": "7879s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T18:30:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T18:30:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6281,33 +6939,33 @@
                 "voiceover": [],
                 "subtitles": []
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304086?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304087?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304086",
+                  "url": "https://tickets.cinemacity.cz/api/order/304087",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304086?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304087?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304086?lang=cs",
-              "presentationCode": "304086",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304087?lang=cs",
+              "presentationCode": "304087",
               "soldOut": false,
-              "availabilityRatio": 0.9602,
+              "availabilityRatio": 0.9823,
               "auditorium": "Sál 06",
               "auditoriumTinyName": "6"
             },
             {
-              "id": "304186",
+              "id": "304175",
               "filmId": "7879s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T18:40:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T18:40:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6327,33 +6985,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304186?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304175?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304186",
+                  "url": "https://tickets.cinemacity.cz/api/order/304175",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304186?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304175?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304186?lang=cs",
-              "presentationCode": "304186",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304175?lang=cs",
+              "presentationCode": "304175",
               "soldOut": false,
-              "availabilityRatio": 0.9586,
+              "availabilityRatio": 0.9517,
               "auditorium": "Sál 02",
               "auditoriumTinyName": "2"
             },
             {
-              "id": "299195",
+              "id": "299196",
               "filmId": "8105s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T19:00:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T19:00:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6375,33 +7033,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/299195?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/299196?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/299195",
+                  "url": "https://tickets.cinemacity.cz/api/order/299196",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/299195?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/299196?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299195?lang=cs",
-              "presentationCode": "299195",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299196?lang=cs",
+              "presentationCode": "299196",
               "soldOut": false,
-              "availabilityRatio": 0.1247,
+              "availabilityRatio": 0.1377,
               "auditorium": "IMAX VOLVO",
               "auditoriumTinyName": "IMAX"
             },
             {
-              "id": "304116",
+              "id": "304117",
               "filmId": "2366s3sx1",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T19:10:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T19:10:00",
               "attributeIds": [
                 "2d",
                 "action",
@@ -6422,33 +7080,33 @@
                 "voiceover": [],
                 "subtitles": []
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304116?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304117?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304116",
+                  "url": "https://tickets.cinemacity.cz/api/order/304117",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304116?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304117?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304116?lang=cs",
-              "presentationCode": "304116",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304117?lang=cs",
+              "presentationCode": "304117",
               "soldOut": false,
-              "availabilityRatio": 0.9198,
+              "availabilityRatio": 0.9877,
               "auditorium": "Sál 08",
               "auditoriumTinyName": "8"
             },
             {
-              "id": "304155",
+              "id": "304156",
               "filmId": "7803s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T19:20:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T19:20:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6468,33 +7126,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304155?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304156?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304155",
+                  "url": "https://tickets.cinemacity.cz/api/order/304156",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304155?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304156?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304155?lang=cs",
-              "presentationCode": "304155",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304156?lang=cs",
+              "presentationCode": "304156",
               "soldOut": false,
               "availabilityRatio": 0.8923,
               "auditorium": "Sál 03",
               "auditoriumTinyName": "3"
             },
             {
-              "id": "304140",
+              "id": "304141",
               "filmId": "8105s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T19:40:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T19:40:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6515,33 +7173,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304140?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304141?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304140",
+                  "url": "https://tickets.cinemacity.cz/api/order/304141",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304140?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304141?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304140?lang=cs",
-              "presentationCode": "304140",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304141?lang=cs",
+              "presentationCode": "304141",
               "soldOut": false,
-              "availabilityRatio": 0.8527,
+              "availabilityRatio": 0.7363,
               "auditorium": "Sál 01",
               "auditoriumTinyName": "1"
             },
             {
-              "id": "304095",
+              "id": "304096",
               "filmId": "7879s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T20:00:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T20:00:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6561,33 +7219,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304095?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304096?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304095",
+                  "url": "https://tickets.cinemacity.cz/api/order/304096",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304095?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304096?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304095?lang=cs",
-              "presentationCode": "304095",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304096?lang=cs",
+              "presentationCode": "304096",
               "soldOut": false,
-              "availabilityRatio": 0.9484,
+              "availabilityRatio": 0.9355,
               "auditorium": "Sál 07",
               "auditoriumTinyName": "7"
             },
             {
-              "id": "304125",
+              "id": "304126",
               "filmId": "2366s3sx1",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T20:20:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T20:20:00",
               "attributeIds": [
                 "2d",
                 "action",
@@ -6608,33 +7266,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304125?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304126?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304125",
+                  "url": "https://tickets.cinemacity.cz/api/order/304126",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304125?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304126?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304125?lang=cs",
-              "presentationCode": "304125",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304126?lang=cs",
+              "presentationCode": "304126",
               "soldOut": false,
               "availabilityRatio": 1.0,
               "auditorium": "Sál 04",
               "auditoriumTinyName": "4"
             },
             {
-              "id": "304077",
+              "id": "304078",
               "filmId": "7879s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T21:00:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T21:00:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6654,33 +7312,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304077?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304078?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304077",
+                  "url": "https://tickets.cinemacity.cz/api/order/304078",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304077?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304078?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304077?lang=cs",
-              "presentationCode": "304077",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304078?lang=cs",
+              "presentationCode": "304078",
               "soldOut": false,
               "availabilityRatio": 1.0,
               "auditorium": "Sál 05",
               "auditoriumTinyName": "5"
             },
             {
-              "id": "304089",
+              "id": "304090",
               "filmId": "7879s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T21:40:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T21:40:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6700,33 +7358,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304089?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304090?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304089",
+                  "url": "https://tickets.cinemacity.cz/api/order/304090",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304089?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304090?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304089?lang=cs",
-              "presentationCode": "304089",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304090?lang=cs",
+              "presentationCode": "304090",
               "soldOut": false,
-              "availabilityRatio": 0.9956,
+              "availabilityRatio": 1.0,
               "auditorium": "Sál 06",
               "auditoriumTinyName": "6"
             },
             {
-              "id": "304119",
+              "id": "304120",
               "filmId": "8344s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T21:50:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T21:50:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6745,33 +7403,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304119?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304120?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304119",
+                  "url": "https://tickets.cinemacity.cz/api/order/304120",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304119?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304120?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304119?lang=cs",
-              "presentationCode": "304119",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304120?lang=cs",
+              "presentationCode": "304120",
               "soldOut": false,
               "availabilityRatio": 1.0,
               "auditorium": "Sál 08",
               "auditoriumTinyName": "8"
             },
             {
-              "id": "304188",
+              "id": "304178",
               "filmId": "8105s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T21:50:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T21:50:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6792,33 +7450,33 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/304188?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/304178?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/304188",
+                  "url": "https://tickets.cinemacity.cz/api/order/304178",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304188?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/304178?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304188?lang=cs",
-              "presentationCode": "304188",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/304178?lang=cs",
+              "presentationCode": "304178",
               "soldOut": false,
-              "availabilityRatio": 0.9724,
+              "availabilityRatio": 0.9931,
               "auditorium": "Sál 02",
               "auditoriumTinyName": "2"
             },
             {
-              "id": "299198",
+              "id": "299199",
               "filmId": "8105s2r",
               "cinemaId": "1052",
-              "businessDay": "2026-12-28",
-              "eventDateTime": "2026-12-28T22:20:00",
+              "businessDay": "2026-12-29",
+              "eventDateTime": "2026-12-29T22:20:00",
               "attributeIds": [
                 "12-plus",
                 "2d",
@@ -6840,24 +7498,24 @@
                   "cs"
                 ]
               },
-              "bookingLink": "https://tickets.cinemacity.cz/api/order/299198?lang=cs",
+              "bookingLink": "https://tickets.cinemacity.cz/api/order/299199?lang=cs",
               "compositeBookingLink": {
                 "type": "PG",
                 "bookingUrl": {
-                  "url": "https://tickets.cinemacity.cz/api/order/299198",
+                  "url": "https://tickets.cinemacity.cz/api/order/299199",
                   "params": {
                     "lang": "cs-CZ"
                   }
                 },
-                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/299198?lang=cs",
+                "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/299199?lang=cs",
                 "blockOnlineSales": false,
                 "blockOnlineSalesUntil": null,
                 "serviceUrl": "https://www.cinemacity.cz/booking"
               },
-              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299198?lang=cs",
-              "presentationCode": "299198",
+              "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299199?lang=cs",
+              "presentationCode": "299199",
               "soldOut": false,
-              "availabilityRatio": 0.2494,
+              "availabilityRatio": 0.2312,
               "auditorium": "IMAX VOLVO",
               "auditoriumTinyName": "IMAX"
             }
@@ -7013,7 +7671,7 @@
       }
     },
     {
-      "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events-dates/in-cinema/1052/as-at-date/2026-12-28?attr=&lang=cs_CZ&noAttr=event,marathon,pre",
+      "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events-dates/in-cinema/1052/as-at-date/2026-12-29?attr=&lang=cs_CZ&noAttr=event,marathon,pre",
       "status": 200,
       "content_type": "application/json;charset=utf-8",
       "payload": {
